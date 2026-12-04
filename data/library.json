@@ -1,0 +1,5471 @@
+{
+  "format": "mygarmin-library-v1",
+  "note": "Кожна вправа має точний ідентифікатор зі словника Garmin (category/exercise). Перевірено за app/data/garmin_catalog_check.json у тестах.",
+  "equipment": {
+    "pullup_bar": "Турнік",
+    "parallel_bars": "Бруси",
+    "bench": "Лава",
+    "dumbbells": "Гантелі: фіксовані 0,5–10 кг (до 10 кг крок 1 кг), розбірні до 15 кг, гексагональні від 12,5 кг (крок 2,5 кг)",
+    "barbell": "Штанга",
+    "squat_rack": "Стійки для штанги",
+    "jump_rope": "Скакалка",
+    "elliptical": "Орбітрек",
+    "treadmill": "Бігова доріжка",
+    "rower": "Гребний тренажер (Rogue Echo, повітряний)",
+    "upper_cable": "Верхній блок (тяга до грудей, канат)",
+    "lower_cable": "Нижній блок (тяга сидячи, Паллоф)",
+    "hyperextension_bench": "Лава для гіперекстензії 45°",
+    "preacher_bench": "Лава Скотта з EZ-грифом",
+    "open_space": "Вільне місце 10+ м (човниковий біг)",
+    "plyo_box": "Куб для стрибків",
+    "cable_rope": "Канатна рукоять для блока",
+    "leg_press": "Жим ногами 45°",
+    "leg_extension": "Розгинання ніг сидячи",
+    "tbar_row": "Т-тяга з упором грудьми",
+    "ab_coaster": "Ab Coaster (тренажер для пресу)",
+    "kettlebells": "Гирі 16 і 20 кг (+ третя, вагу уточнити)",
+    "battle_rope": "Канат для хвиль (battle rope)",
+    "sandbag": "Мішки з піском 10 і 15 кг",
+    "calf_standing": "Тренажер: підйом на носки стоячи",
+    "calf_seated": "Тренажер: підйом на носки сидячи",
+    "cable_crossover": "Кросовер (два блоки, висота регулюється)",
+    "incline_bench": "Регульована лава (нахил)",
+    "bench_press": "Лава для жиму зі стійками",
+    "chest_press": "Важільний тренажер: жим від грудей",
+    "aerobic_step": "Степ-платформи",
+    "punching_bag": "Боксерський мішок і лапи",
+    "foam_roller": "Масажний ролик",
+    "med_ball": "Медболи 6 кг",
+    "mats": "Гімнастичні мати"
+  },
+  "dumbbell": {
+    "min_kg": 0.5,
+    "step_kg": 2.5,
+    "weights": [
+      0.5,
+      1,
+      2,
+      2.5,
+      3,
+      4,
+      5,
+      6,
+      7,
+      7.5,
+      8,
+      9,
+      10,
+      12.5,
+      15,
+      17.5,
+      20,
+      22.5,
+      25,
+      27.5,
+      30
+    ],
+    "note": "Фіксовані 0,5, 1 і 2–10 кг (крок 1 кг), розбірні до 15 кг (крок 2,5 кг), гексагональні від 12,5 кг (крок 2,5 кг)."
+  },
+  "exercises": {
+    "pullup_neg": {
+      "name": "Підтягування: стрибок і повільне опускання",
+      "garmin_name": "Jumping Pull-ups",
+      "garmin": {
+        "category": "PULL_UP",
+        "exercise": "JUMPING_PULL_UPS"
+      },
+      "catalog": "strength",
+      "pattern": "pull_v",
+      "equipment": [
+        "pullup_bar"
+      ],
+      "calisthenics": true,
+      "level": 2,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        3,
+        6
+      ],
+      "step": 1,
+      "next": "pullup",
+      "prev": null,
+      "tempo": "опускання 5 с",
+      "scene": "pullup_neg",
+      "guide": {
+        "why": "Ексцентрична сила спини й рук — найшвидший шлях до першого повного підтягування без гуми.",
+        "setup": "Стань під турніком (за потреби — на лаву). Хват трохи ширше плечей, долоні від себе.",
+        "move": "Стрибком вийди у верхню точку: підборіддя над перекладиною, лікті притиснуті. Опускайся рівно 5 с до майже прямих рук.",
+        "finish": "Стань на підлогу, видихни, повтори. Не стрибай униз — кожне опускання контрольоване.",
+        "check": [
+          "Опускання триває 5 с, а не падіння",
+          "Плечі не підтягуються до вух у нижній точці",
+          "Корпус не розгойдується"
+        ],
+        "mistakes": [
+          "Різко «скидати» себе вниз останні 10 см",
+          "Висіти розслабленими плечима при болю"
+        ],
+        "easier": "Опускання 3 с або 1 повторення менше. Якщо плечі болять — заміни на тягу верхнього блока або підтягування з опорою ногами на куб."
+      },
+      "muscles": {
+        "p": [
+          "back"
+        ],
+        "s": [
+          "biceps"
+        ]
+      },
+      "stress": [
+        "shoulder"
+      ]
+    },
+    "y_raise": {
+      "name": "Y-підйом рук лежачи на животі",
+      "garmin_name": "Floor Y Raise",
+      "garmin": {
+        "category": "SHOULDER_STABILITY",
+        "exercise": "FLOOR_Y_RAISE"
+      },
+      "catalog": "strength",
+      "pattern": "shoulder_health",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        8,
+        15
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "tempo": "2 с утримання вгорі",
+      "scene": "y_raise",
+      "guide": {
+        "why": "Нижня частина трапецієподібного м’яза й лопатки — противага віджиманням і брусам, здорові плечі над головою.",
+        "setup": "Ляж на живіт, руки витягнуті вперед під кутом, як літера «Y», великі пальці вгору. Лоб на рушнику.",
+        "move": "Опусти лопатки вниз і назад, підніми прямі руки на 3–5 см від підлоги.",
+        "finish": "Утримай 2 с і повільно опусти.",
+        "check": [
+          "Шия розслаблена, плечі далеко від вух",
+          "Поперек не прогинається"
+        ],
+        "mistakes": [
+          "Підіймати груди замість рук",
+          "Ривки"
+        ],
+        "easier": "Менша амплітуда або руки зігнуті."
+      },
+      "mat": true,
+      "muscles": {
+        "p": [
+          "shoulders"
+        ],
+        "s": [
+          "back"
+        ]
+      }
+    },
+    "pullup": {
+      "name": "Підтягування",
+      "garmin_name": "Pull-up",
+      "garmin": {
+        "category": "PULL_UP",
+        "exercise": "PULL_UP"
+      },
+      "catalog": "strength",
+      "pattern": "pull_v",
+      "equipment": [
+        "pullup_bar"
+      ],
+      "calisthenics": true,
+      "level": 4,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        1,
+        8
+      ],
+      "step": 1,
+      "next": null,
+      "prev": "pullup_neg",
+      "scene": "pullup",
+      "guide": {
+        "why": "Базова вертикальна тяга власною вагою.",
+        "setup": "Повний вис, хват трохи ширше плечей, ноги разом, корпус напружений.",
+        "move": "Опусти лопатки й тягни лікті вниз до ребер, доки підборіддя не стане над перекладиною.",
+        "finish": "Опускайся 2–3 с до майже прямих рук.",
+        "check": [
+          "Без ривка ногами",
+          "Підборіддя над перекладиною",
+          "Повний контроль униз"
+        ],
+        "mistakes": [
+          "Кіпінг і розгойдування",
+          "Пів-амплітуди"
+        ],
+        "easier": "Повернись до стрибка й повільного опускання."
+      },
+      "muscles": {
+        "p": [
+          "back"
+        ],
+        "s": [
+          "biceps"
+        ]
+      },
+      "stress": [
+        "shoulder"
+      ]
+    },
+    "latpulldown": {
+      "name": "Тяга верхнього блока до грудей",
+      "garmin_name": "Lat Pulldown",
+      "garmin": {
+        "category": "PULL_UP",
+        "exercise": "LAT_PULLDOWN"
+      },
+      "catalog": "strength",
+      "pattern": "pull_v",
+      "equipment": [
+        "upper_cable"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "machine",
+      "range": [
+        8,
+        12
+      ],
+      "step": 1,
+      "load_step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "latpulldown",
+      "guide": {
+        "why": "Набирає об’єм вертикальної тяги, якого поки не дає турнік.",
+        "setup": "Стегна під валиком, широка рукоятка, хват трохи ширше плечей. Груди вгору.",
+        "move": "Тягни рукоятку перед обличчям до верхньої частини грудей, лікті вниз і трохи назад.",
+        "finish": "Повільно відпусти до прямих рук, не дозволяй вазі смикати плечі.",
+        "check": [
+          "Тяга перед обличчям, не за голову",
+          "Корпус майже вертикальний",
+          "Лишається 2 повторення в запасі"
+        ],
+        "mistakes": [
+          "Відкидатися назад усім тілом",
+          "Тягнути руками без лопаток"
+        ],
+        "easier": "−5 кг на блоці."
+      },
+      "muscles": {
+        "p": [
+          "back"
+        ],
+        "s": [
+          "biceps"
+        ]
+      },
+      "stress": [
+        "shoulder"
+      ]
+    },
+    "row_db": {
+      "name": "Тяга гантелі однією рукою з опорою на лаву",
+      "garmin_name": "Single-arm Neutral-grip Dumbbell Row",
+      "garmin": {
+        "category": "ROW",
+        "exercise": "SINGLE_ARM_NEUTRAL_GRIP_DUMBBELL_ROW"
+      },
+      "catalog": "strength",
+      "pattern": "pull_h",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "reps",
+      "sides": true,
+      "load": "one_dumbbell",
+      "range": [
+        8,
+        12
+      ],
+      "step": 1,
+      "load_step": 2.5,
+      "next": null,
+      "prev": null,
+      "scene": "row1",
+      "guide": {
+        "why": "Спина й утримання корпуса без скручування.",
+        "setup": "Коліно й долоня однієї сторони на лаві, друга стопа на підлозі. Спина рівна.",
+        "move": "На видиху веди лікоть уздовж тулуба до таза.",
+        "finish": "Повільно опусти гантель до майже прямої руки, плечі не розвертаються.",
+        "check": [
+          "Таз і плечі паралельні підлозі",
+          "Лікоть іде до таза, не в сторону"
+        ],
+        "mistakes": [
+          "Ривок корпусом",
+          "Плече до вуха"
+        ],
+        "easier": "Мінус 2 повторення на підхід."
+      },
+      "muscles": {
+        "p": [
+          "back"
+        ],
+        "s": [
+          "biceps",
+          "shoulders"
+        ]
+      }
+    },
+    "pushup_incline": {
+      "name": "Віджимання від лави",
+      "garmin_name": "Incline Push-up",
+      "garmin": {
+        "category": "PUSH_UP",
+        "exercise": "INCLINE_PUSH_UP"
+      },
+      "catalog": "strength",
+      "pattern": "push_h",
+      "equipment": [
+        "bench"
+      ],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        8,
+        15
+      ],
+      "step": 1,
+      "next": "pushup",
+      "prev": null,
+      "scene": "incline",
+      "guide": {
+        "why": "Легший варіант віджимань для розминки та накопичення об’єму.",
+        "setup": "Долоні на краю стійкої лави, тіло одна лінія від голови до п’ят.",
+        "move": "Зігни лікті під кутом 30–60° до тулуба, груди до краю лави.",
+        "finish": "Відштовхнись до прямих рук, не провалюючи таз.",
+        "check": [
+          "Таз не провисає",
+          "Лава не ковзає"
+        ],
+        "mistakes": [
+          "Лікті строго в сторони"
+        ],
+        "easier": "Вища опора (стіл, підвіконня)."
+      },
+      "muscles": {
+        "p": [
+          "chest"
+        ],
+        "s": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "stress": [
+        "wrist"
+      ]
+    },
+    "pushup": {
+      "name": "Віджимання від підлоги",
+      "garmin_name": "Push-up",
+      "garmin": {
+        "category": "PUSH_UP",
+        "exercise": "PUSH_UP"
+      },
+      "catalog": "strength",
+      "pattern": "push_h",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 2,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        6,
+        15
+      ],
+      "step": 1,
+      "next": "pushup_decline",
+      "prev": "pushup_incline",
+      "scene": "pushup",
+      "guide": {
+        "why": "Груди, трицепси, плечі й корпус як одна система.",
+        "setup": "Долоні трохи ширше плечей, стопи разом або на ширині таза, сідниці напружені.",
+        "move": "Опускай тіло єдиною лінією, лікті 30–60° до тулуба, груди майже торкаються підлоги.",
+        "finish": "Відштовхнись до прямих рук, лопатки трохи розводяться.",
+        "check": [
+          "Таз не провисає й не стирчить",
+          "Повна амплітуда"
+        ],
+        "mistakes": [
+          "Завалювати поперек",
+          "Голова тягнеться вперед"
+        ],
+        "easier": "Віджимання від лави."
+      },
+      "muscles": {
+        "p": [
+          "chest"
+        ],
+        "s": [
+          "triceps",
+          "shoulders",
+          "core"
+        ]
+      },
+      "stress": [
+        "wrist"
+      ]
+    },
+    "pushup_decline": {
+      "name": "Віджимання з ногами на лаві",
+      "garmin_name": "Decline Push-up",
+      "garmin": {
+        "category": "PUSH_UP",
+        "exercise": "DECLINE_PUSH_UP"
+      },
+      "catalog": "strength",
+      "pattern": "push_h",
+      "equipment": [
+        "bench"
+      ],
+      "calisthenics": true,
+      "level": 3,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        6,
+        15
+      ],
+      "step": 1,
+      "next": null,
+      "prev": "pushup",
+      "scene": "pushup_decline",
+      "guide": {
+        "why": "Більше навантаження на плечі й верх грудей без обтяження.",
+        "setup": "Стопи на лаві, долоні на підлозі трохи ширше плечей.",
+        "move": "Опускайся єдиною лінією, не прогинаючи поперек.",
+        "finish": "Відштовхнись до прямих рук.",
+        "check": [
+          "Корпус рівний",
+          "Плечі без болю"
+        ],
+        "mistakes": [
+          "Провисання таза"
+        ],
+        "easier": "Звичайні віджимання від підлоги."
+      },
+      "muscles": {
+        "p": [
+          "chest",
+          "shoulders"
+        ],
+        "s": [
+          "triceps"
+        ]
+      },
+      "stress": [
+        "shoulder",
+        "wrist"
+      ]
+    },
+    "dip_neg": {
+      "name": "Бруси: повільне опускання",
+      "garmin_name": "Body Weight Dip",
+      "garmin": {
+        "category": "TRICEPS_EXTENSION",
+        "exercise": "BODY_WEIGHT_DIP"
+      },
+      "catalog": "strength",
+      "pattern": "push_dip",
+      "equipment": [
+        "parallel_bars"
+      ],
+      "calisthenics": true,
+      "level": 2,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        3,
+        6
+      ],
+      "step": 1,
+      "next": "dip",
+      "prev": null,
+      "tempo": "опускання 4 с",
+      "scene": "dip_neg",
+      "guide": {
+        "why": "Сила жиму власною вагою; готує до повних віджимань на брусах.",
+        "setup": "Вийди в упор на прямих руках (стрибком або з лави). Плечі опущені, ноги зігнуті позаду.",
+        "move": "Опускайся 4 с, лікті назад, доки плече не стане приблизно паралельно підлозі або до комфортної глибини.",
+        "finish": "Стань на підлогу й знову вийди в упор. Вгору поки не жми.",
+        "check": [
+          "Плечі не піднімаються до вух",
+          "Без болю спереду плеча",
+          "Опускання рівномірне"
+        ],
+        "mistakes": [
+          "Глибше, ніж дозволяють плечі",
+          "Падіння в нижній точці"
+        ],
+        "easier": "Лише утримання упору 10–20 с або мілкіше опускання."
+      },
+      "muscles": {
+        "p": [
+          "chest",
+          "triceps"
+        ],
+        "s": [
+          "shoulders"
+        ]
+      },
+      "stress": [
+        "shoulder",
+        "wrist"
+      ]
+    },
+    "dip": {
+      "name": "Віджимання на брусах",
+      "garmin_name": "Body Weight Dip",
+      "garmin": {
+        "category": "TRICEPS_EXTENSION",
+        "exercise": "BODY_WEIGHT_DIP"
+      },
+      "catalog": "strength",
+      "pattern": "push_dip",
+      "equipment": [
+        "parallel_bars"
+      ],
+      "calisthenics": true,
+      "level": 3,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        3,
+        12
+      ],
+      "step": 1,
+      "next": null,
+      "prev": "dip_neg",
+      "scene": "dip",
+      "guide": {
+        "why": "Повний жим власною вагою.",
+        "setup": "Упор на прямих руках, плечі опущені.",
+        "move": "Опускайся до комфортної глибини, лікті назад.",
+        "finish": "Вичави себе вгору до прямих рук.",
+        "check": [
+          "Плечі без болю",
+          "Без ривків"
+        ],
+        "mistakes": [
+          "Надто глибоко",
+          "Розгойдування ногами"
+        ],
+        "easier": "Повернись до повільного опускання."
+      },
+      "muscles": {
+        "p": [
+          "chest",
+          "triceps"
+        ],
+        "s": [
+          "shoulders"
+        ]
+      },
+      "stress": [
+        "shoulder",
+        "wrist"
+      ]
+    },
+    "pike_pushup": {
+      "name": "Віджимання «пайк» (на плечі)",
+      "garmin_name": "Pike Push-up",
+      "garmin": {
+        "category": "PUSH_UP",
+        "exercise": "PIKE_PUSH_UP"
+      },
+      "catalog": "strength",
+      "pattern": "push_v",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 2,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        5,
+        12
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "scene": "pike_pushup",
+      "guide": {
+        "why": "Жим над головою власною вагою — плечі для сноуборду, танців і стійки на руках у майбутньому.",
+        "setup": "З упору лежачи підніми таз угору — тіло у формі перевернутої «V». Долоні на ширині плечей.",
+        "move": "Зігни лікті й опусти верх голови до точки перед долонями.",
+        "finish": "Відштовхнись назад до прямих рук, таз залишається високо.",
+        "check": [
+          "Таз високо весь підхід",
+          "Лікті не розходяться строго в сторони"
+        ],
+        "mistakes": [
+          "Перетворити рух на звичайне віджимання",
+          "Вдаритися головою"
+        ],
+        "easier": "Менша амплітуда або руки на лаві."
+      },
+      "muscles": {
+        "p": [
+          "shoulders"
+        ],
+        "s": [
+          "triceps"
+        ]
+      },
+      "stress": [
+        "shoulder",
+        "wrist"
+      ]
+    },
+    "goblet": {
+      "name": "Гоблет-присідання",
+      "garmin_name": "Goblet Squat",
+      "garmin": {
+        "category": "SQUAT",
+        "exercise": "GOBLET_SQUAT"
+      },
+      "catalog": "strength",
+      "pattern": "squat",
+      "equipment": [
+        "dumbbells"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "one_dumbbell",
+      "range": [
+        8,
+        12
+      ],
+      "step": 1,
+      "load_step": 2.5,
+      "next": null,
+      "prev": null,
+      "scene": "goblet",
+      "guide": {
+        "why": "Сила ніг і глибокий присід із рівною спиною.",
+        "setup": "Одна гантель вертикально біля грудей, стопи трохи ширше плечей.",
+        "move": "Опускай таз між стопами, коліна йдуть у напрямку носків.",
+        "finish": "Встань, відштовхуючись усією стопою.",
+        "check": [
+          "П’яти на підлозі",
+          "Спина рівна",
+          "2 повторення в запасі"
+        ],
+        "mistakes": [
+          "Коліна всередину",
+          "Гантель відходить від грудей"
+        ],
+        "easier": "−2,5 кг або присідання без ваги."
+      },
+      "muscles": {
+        "p": [
+          "quads",
+          "glutes"
+        ],
+        "s": [
+          "core"
+        ]
+      },
+      "stress": [
+        "knee"
+      ]
+    },
+    "squat_bw": {
+      "name": "Присідання без ваги",
+      "garmin_name": "Squat",
+      "garmin": {
+        "category": "SQUAT",
+        "exercise": "SQUAT"
+      },
+      "catalog": "strength",
+      "pattern": "squat",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        10,
+        20
+      ],
+      "step": 2,
+      "next": null,
+      "prev": null,
+      "scene": "air_squat",
+      "guide": {
+        "why": "Розминка колін, кульшових і гомілкостопів.",
+        "setup": "Стопи на ширині плечей.",
+        "move": "Плавно присідай у комфортну глибину.",
+        "finish": "Встань, не відриваючи п’ят.",
+        "check": [
+          "Коліна в напрямку носків"
+        ],
+        "mistakes": [
+          "Поспіх"
+        ],
+        "easier": "Менша глибина."
+      },
+      "muscles": {
+        "p": [
+          "quads"
+        ],
+        "s": [
+          "glutes"
+        ]
+      },
+      "stress": [
+        "knee"
+      ]
+    },
+    "rev_lunge_offset": {
+      "name": "Випад назад із гантеллю в одній руці",
+      "garmin_name": "Offset Dumbbell Reverse Lunge",
+      "garmin": {
+        "category": "LUNGE",
+        "exercise": "OFFSET_DUMBBELL_REVERSE_LUNGE"
+      },
+      "catalog": "strength",
+      "pattern": "lunge",
+      "equipment": [
+        "dumbbells"
+      ],
+      "calisthenics": false,
+      "level": 2,
+      "unit": "reps",
+      "sides": true,
+      "load": "one_dumbbell",
+      "range": [
+        6,
+        10
+      ],
+      "step": 1,
+      "load_step": 2.5,
+      "next": null,
+      "prev": null,
+      "scene": "reverse",
+      "guide": {
+        "why": "Сила однієї ноги та бічна стабільність корпуса — база для бігу, сноуборду й танців.",
+        "setup": "Гантель в одній руці збоку, стопи на ширині таза. Гантель у руці з боку ноги, що крокує назад.",
+        "move": "Крок назад, опусти заднє коліно майже до підлоги. Корпус не нахиляється в бік гантелі.",
+        "finish": "Відштовхнись передньою п’ятою й повернись у стійку. Спершу всі повторення однієї ноги, потім зміни руку й ногу.",
+        "check": [
+          "Переднє коліно над стопою",
+          "Плечі рівні",
+          "Таз не розвертається"
+        ],
+        "mistakes": [
+          "Короткий крок — коліно далеко за носок",
+          "Нахил у бік гантелі"
+        ],
+        "easier": "Без гантелі."
+      },
+      "muscles": {
+        "p": [
+          "quads",
+          "glutes"
+        ],
+        "s": [
+          "core"
+        ]
+      },
+      "stress": [
+        "knee"
+      ]
+    },
+    "split_squat_db": {
+      "name": "Болгарський присід із гантелями",
+      "garmin_name": "Dumbbell Bulgarian Split Squat",
+      "garmin": {
+        "category": "LUNGE",
+        "exercise": "DUMBBELL_BULGARIAN_SPLIT_SQUAT"
+      },
+      "catalog": "strength",
+      "pattern": "lunge",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ],
+      "calisthenics": false,
+      "level": 3,
+      "unit": "reps",
+      "sides": true,
+      "load": "each_dumbbell",
+      "range": [
+        6,
+        10
+      ],
+      "step": 1,
+      "load_step": 2.5,
+      "next": null,
+      "prev": null,
+      "scene": "split_squat",
+      "guide": {
+        "why": "Важкий варіант роботи на одній нозі.",
+        "setup": "Задня стопа на лаві, гантелі в опущених руках.",
+        "move": "Опускай таз униз, переднє коліно над стопою.",
+        "finish": "Відштовхнись передньою п’ятою.",
+        "check": [
+          "Рівновага без хитання"
+        ],
+        "mistakes": [
+          "Надто близько до лави"
+        ],
+        "easier": "Випад назад."
+      },
+      "muscles": {
+        "p": [
+          "quads",
+          "glutes"
+        ],
+        "s": []
+      },
+      "stress": [
+        "knee"
+      ]
+    },
+    "side_lunge": {
+      "name": "Бічний випад",
+      "garmin_name": "Side Lunge",
+      "garmin": {
+        "category": "LUNGE",
+        "exercise": "SIDE_LUNGE"
+      },
+      "catalog": "strength",
+      "pattern": "lunge_lateral",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        6,
+        12
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "scene": "native_wide_side_lunge",
+      "guide": {
+        "why": "Бічна сила й рухливість привідних м’язів — сноуборд, танці, зміна напрямку.",
+        "setup": "Широка стійка, носки трохи назовні.",
+        "move": "Відведи таз назад і вбік, згинаючи одне коліно; друга нога пряма, стопа на підлозі.",
+        "finish": "Відштовхнись і повернись у центр. Спершу всі повтори в один бік.",
+        "check": [
+          "П’ята зігнутої ноги на підлозі",
+          "Коліно над стопою"
+        ],
+        "mistakes": [
+          "Округлити спину",
+          "Коліно всередину"
+        ],
+        "easier": "Менша глибина, руки на опорі."
+      },
+      "muscles": {
+        "p": [
+          "glutes",
+          "quads"
+        ],
+        "s": []
+      },
+      "stress": [
+        "knee"
+      ]
+    },
+    "sl_rdl": {
+      "name": "Румунська тяга на одній нозі з гантеллю",
+      "garmin_name": "Single-leg Romanian Deadlift with Dumbbell",
+      "garmin": {
+        "category": "DEADLIFT",
+        "exercise": "SINGLE_LEG_ROMANIAN_DEADLIFT_WITH_DUMBBELL"
+      },
+      "catalog": "strength",
+      "pattern": "hinge",
+      "equipment": [
+        "dumbbells"
+      ],
+      "calisthenics": false,
+      "level": 2,
+      "unit": "reps",
+      "sides": true,
+      "load": "one_dumbbell",
+      "range": [
+        6,
+        10
+      ],
+      "step": 1,
+      "load_step": 2.5,
+      "next": null,
+      "prev": null,
+      "scene": "sl_rdl",
+      "guide": {
+        "why": "Задня поверхня стегна, сідниці й баланс на одній нозі.",
+        "setup": "Стій на одній нозі, коліно м’яке. Гантель у протилежній руці.",
+        "move": "Нахиляйся від таза вперед, вільна нога йде назад в одну лінію з корпусом. Гантель опускається біля гомілки.",
+        "finish": "Повернись угору, стискаючи сідницю опорної ноги. Спершу всі повтори на одній нозі.",
+        "check": [
+          "Таз не розвертається вбік",
+          "Спина рівна",
+          "Вільна нога продовжує лінію корпуса"
+        ],
+        "mistakes": [
+          "Згинатися спиною замість таза",
+          "Поспіх і втрата рівноваги"
+        ],
+        "easier": "Кінчики пальців вільної ноги торкаються підлоги позаду."
+      },
+      "muscles": {
+        "p": [
+          "hamstrings",
+          "glutes"
+        ],
+        "s": [
+          "core"
+        ]
+      },
+      "stress": [
+        "back"
+      ]
+    },
+    "rdl": {
+      "name": "Румунська тяга з гантелями",
+      "garmin_name": "Romanian Deadlift",
+      "garmin": {
+        "category": "DEADLIFT",
+        "exercise": "ROMANIAN_DEADLIFT"
+      },
+      "catalog": "strength",
+      "pattern": "hinge",
+      "equipment": [
+        "dumbbells"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "each_dumbbell",
+      "range": [
+        8,
+        12
+      ],
+      "step": 1,
+      "load_step": 2.5,
+      "next": null,
+      "prev": null,
+      "scene": "deadlift",
+      "guide": {
+        "why": "Задня поверхня стегна та сідниці.",
+        "setup": "Гантелі перед стегнами, стопи на ширині таза.",
+        "move": "Відведи таз назад, гантелі ковзають уздовж ніг, спина рівна.",
+        "finish": "Встань, стиснувши сідниці.",
+        "check": [
+          "Спина рівна",
+          "Гантелі близько до ніг"
+        ],
+        "mistakes": [
+          "Згинати коліна як у присіді"
+        ],
+        "easier": "Менша амплітуда."
+      },
+      "muscles": {
+        "p": [
+          "hamstrings",
+          "glutes"
+        ],
+        "s": [
+          "lower_back"
+        ]
+      },
+      "stress": [
+        "back"
+      ]
+    },
+    "sl_hip_raise": {
+      "name": "Сідничний міст на одній нозі",
+      "garmin_name": "Single-leg Hip Raise",
+      "garmin": {
+        "category": "HIP_RAISE",
+        "exercise": "SINGLE_LEG_HIP_RAISE"
+      },
+      "catalog": "strength",
+      "pattern": "hinge",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 2,
+      "unit": "reps",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        8,
+        15
+      ],
+      "step": 1,
+      "next": null,
+      "prev": "hip_raise",
+      "scene": "sl_bridge",
+      "guide": {
+        "why": "Сідниці по одній стороні — стабільність таза під час бігу.",
+        "setup": "Лежачи на спині, одна стопа на підлозі, друга нога випрямлена.",
+        "move": "Підніми таз, відштовхуючись п’ятою опорної ноги; таз не перекошується.",
+        "finish": "Затримайся 1 с угорі, повільно опусти.",
+        "check": [
+          "Таз рівний",
+          "Поперек не прогинається"
+        ],
+        "mistakes": [
+          "Відштовхуватися плечима"
+        ],
+        "easier": "Сідничний міст на двох ногах."
+      },
+      "mat": true,
+      "muscles": {
+        "p": [
+          "glutes"
+        ],
+        "s": [
+          "hamstrings"
+        ]
+      }
+    },
+    "hip_raise": {
+      "name": "Сідничний міст",
+      "garmin_name": "Hip Raise",
+      "garmin": {
+        "category": "HIP_RAISE",
+        "exercise": "HIP_RAISE"
+      },
+      "catalog": "strength",
+      "pattern": "hinge",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        10,
+        20
+      ],
+      "step": 2,
+      "next": "sl_hip_raise",
+      "prev": null,
+      "scene": "bridge",
+      "guide": {
+        "why": "Сідниці та розгинання таза.",
+        "setup": "Лежачи на спині, стопи на підлозі.",
+        "move": "Підніми таз до прямої лінії від колін до плечей.",
+        "finish": "Повільно опусти.",
+        "check": [
+          "Поперек не прогинається"
+        ],
+        "mistakes": [
+          "Відштовхуватися носками"
+        ],
+        "easier": "Менша амплітуда."
+      },
+      "mat": true,
+      "muscles": {
+        "p": [
+          "glutes"
+        ],
+        "s": [
+          "hamstrings"
+        ]
+      }
+    },
+    "calf_sl": {
+      "name": "Підйом на носок на одній нозі",
+      "garmin_name": "Single-leg Standing Calf Raise",
+      "garmin": {
+        "category": "CALF_RAISE",
+        "exercise": "SINGLE_LEG_STANDING_CALF_RAISE"
+      },
+      "catalog": "strength",
+      "pattern": "calf",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        10,
+        20
+      ],
+      "step": 2,
+      "next": null,
+      "prev": null,
+      "tempo": "1 с угору, 2 с униз",
+      "scene": "calf_sl",
+      "guide": {
+        "why": "Литки й ахіллове сухожилля — підготовка гомілкостопів до бігу та скакалки.",
+        "setup": "Стань на одну ногу, кінчиками пальців тримайся за стіну чи стійку.",
+        "move": "Підніми п’яту якомога вище, вага на великому пальці.",
+        "finish": "Опускай 2 с до підлоги. Спершу всі повтори однією ногою.",
+        "check": [
+          "Щиколотка не завалюється назовні",
+          "Повна амплітуда"
+        ],
+        "mistakes": [
+          "Пружинити без контролю"
+        ],
+        "easier": "На двох ногах."
+      },
+      "muscles": {
+        "p": [
+          "calves"
+        ],
+        "s": []
+      },
+      "stress": [
+        "ankle"
+      ]
+    },
+    "hanging_knee_raise": {
+      "name": "Підйом колін у висі",
+      "garmin_name": "Hanging Knee Raise",
+      "garmin": {
+        "category": "LEG_RAISE",
+        "exercise": "HANGING_KNEE_RAISE"
+      },
+      "catalog": "strength",
+      "pattern": "core_flex",
+      "equipment": [
+        "pullup_bar"
+      ],
+      "calisthenics": true,
+      "level": 2,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        5,
+        12
+      ],
+      "step": 1,
+      "next": "hanging_leg_raise",
+      "prev": null,
+      "scene": "hanging_knee_raise",
+      "guide": {
+        "why": "Прес і хват; плюс час у висі для майбутніх підтягувань.",
+        "setup": "Вис на турніку, плечі трохи опущені, ноги разом.",
+        "move": "Підніми коліна до рівня таза, трохи підкручуючи таз.",
+        "finish": "Опускай ноги 2 с без розгойдування.",
+        "check": [
+          "Корпус не розгойдується",
+          "Плечі активні"
+        ],
+        "mistakes": [
+          "Закидати ноги махом"
+        ],
+        "easier": "Менша висота колін або «мертвий жук»."
+      },
+      "tempo": "1 с пауза вгорі, 2 с униз",
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": []
+      },
+      "stress": [
+        "shoulder"
+      ]
+    },
+    "deadbug": {
+      "name": "Мертвий жук",
+      "garmin_name": "Dead Bug",
+      "garmin": {
+        "category": "HIP_STABILITY",
+        "exercise": "DEAD_BUG"
+      },
+      "catalog": "strength",
+      "pattern": "core_anti_ext",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        6,
+        12
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "scene": "deadbug",
+      "guide": {
+        "why": "Контроль корпуса й координація протилежних рук і ніг.",
+        "setup": "Лежачи на спині, руки вгору, коліна над тазом під 90°.",
+        "move": "Повільно опусти протилежні руку й ногу, поперек притиснутий.",
+        "finish": "Повернись і зміни сторону.",
+        "check": [
+          "Поперек не відривається"
+        ],
+        "mistakes": [
+          "Поспіх"
+        ],
+        "easier": "Рухай лише ногою."
+      },
+      "mat": true,
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": []
+      }
+    },
+    "side_plank": {
+      "name": "Бічна планка",
+      "garmin_name": "Side Plank",
+      "garmin": {
+        "category": "PLANK",
+        "exercise": "SIDE_PLANK"
+      },
+      "catalog": "strength",
+      "pattern": "core_lat",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        20,
+        45
+      ],
+      "step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "sideplank",
+      "guide": {
+        "why": "Бічні м’язи корпуса — стабільність при поворотах і приземленнях.",
+        "setup": "Лікоть під плечем, ноги прямі одна на одній (легше — коліна зігнуті).",
+        "move": "Підніми таз, тіло в одну лінію.",
+        "finish": "Тримай заданий час, потім інший бік.",
+        "check": [
+          "Таз не провисає"
+        ],
+        "mistakes": [
+          "Плече до вуха"
+        ],
+        "easier": "З колін."
+      },
+      "mat": true,
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": []
+      }
+    },
+    "pallof": {
+      "name": "Жим Паллофа на блоці",
+      "garmin_name": "Cable Core Press",
+      "garmin": {
+        "category": "CORE",
+        "exercise": "CABLE_CORE_PRESS"
+      },
+      "catalog": "strength",
+      "pattern": "core_anti_rot",
+      "equipment": [
+        "lower_cable"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "reps",
+      "sides": true,
+      "load": "machine",
+      "range": [
+        8,
+        12
+      ],
+      "step": 1,
+      "load_step": 5,
+      "next": null,
+      "prev": null,
+      "tempo": "2 с утримання на прямих руках",
+      "scene": "pallof",
+      "guide": {
+        "why": "Протидія скручуванню — стабільність корпуса на сноуборді й у танцях.",
+        "setup": "Потрібен блок на рівні грудей. На тренажері залу такого немає — найближче: нижній блок з одинарною рукояттю, стань на коліно боком до блока на 1–1,5 м, щоб трос ішов майже горизонтально.",
+        "move": "Вижми рукоятку від грудей уперед, не дозволяючи корпусу повернутися до блока.",
+        "finish": "Утримай 2 с і поверни до грудей. Потім інший бік.",
+        "check": [
+          "Плечі й таз дивляться вперед",
+          "Дихання вільне"
+        ],
+        "mistakes": [
+          "Завелика вага — корпус крутить"
+        ],
+        "easier": "−5 кг або ближче до блока."
+      },
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": []
+      }
+    },
+    "bird_dog": {
+      "name": "«Пташка-собака»",
+      "garmin_name": "Opposite Arm and Leg Balance",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "OPPOSITE_ARM_AND_LEG_BALANCE"
+      },
+      "catalog": "strength",
+      "pattern": "core_anti_ext",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        6,
+        10
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "tempo": "2 с утримання",
+      "scene": "birddog",
+      "guide": {
+        "why": "Координація протилежних кінцівок і контроль попереку.",
+        "setup": "Упор на долонях і колінах.",
+        "move": "Витягни протилежні руку й ногу в одну лінію, утримай 2 с.",
+        "finish": "Поверни й зміни сторону.",
+        "check": [
+          "Таз не нахиляється"
+        ],
+        "mistakes": [
+          "Задирати ногу вище корпуса"
+        ],
+        "easier": "Лише нога."
+      },
+      "mat": true,
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": [
+          "lower_back",
+          "glutes"
+        ]
+      },
+      "stress": [
+        "wrist"
+      ]
+    },
+    "bear_crawl": {
+      "name": "Ведмежа хода",
+      "garmin_name": "Bear Crawl",
+      "garmin": {
+        "category": "PLANK",
+        "exercise": "BEAR_CRAWL"
+      },
+      "catalog": "strength",
+      "pattern": "coordination",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 2,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        15,
+        40
+      ],
+      "step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "bear_crawl",
+      "guide": {
+        "why": "Координація всього тіла, плечі й корпус.",
+        "setup": "Упор на долонях і носках, коліна на 3–5 см над підлогою під тазом.",
+        "move": "Маленькі кроки вперед і назад: права рука з лівою ногою, потім навпаки.",
+        "finish": "Таз не піднімається, спина рівна весь час.",
+        "check": [
+          "Коліна низько",
+          "Протилежні рука й нога рухаються разом"
+        ],
+        "mistakes": [
+          "Таз угору"
+        ],
+        "easier": "Утримання позиції без кроків."
+      },
+      "tempo": "коліна 3 см над підлогою, таз не гойдається",
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": [
+          "shoulders",
+          "quads"
+        ]
+      },
+      "stress": [
+        "wrist"
+      ]
+    },
+    "jump_rope": {
+      "name": "Скакалка",
+      "garmin_name": "Jump Rope",
+      "garmin": {
+        "category": "CARDIO",
+        "exercise": "JUMP_ROPE"
+      },
+      "catalog": "strength",
+      "pattern": "plyo",
+      "equipment": [
+        "jump_rope"
+      ],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "rope",
+      "guide": {
+        "why": "Ритм, координація і пружність гомілкостопів — для бігу та танців.",
+        "setup": "Лікті біля тулуба, скакалку обертають кисті.",
+        "move": "Низькі м’які підскоки на передній частині стопи, 2–3 см від підлоги.",
+        "finish": "Якщо збився — спокійно продовж, рахуй лише час.",
+        "check": [
+          "Тихе приземлення",
+          "Коліна м’які"
+        ],
+        "mistakes": [
+          "Високі стрибки",
+          "Махати руками"
+        ],
+        "easier": "Імітація без скакалки."
+      },
+      "muscles": {
+        "p": [],
+        "s": [
+          "calves"
+        ]
+      },
+      "stress": [
+        "knee",
+        "ankle"
+      ]
+    },
+    "lateral_hop": {
+      "name": "Бічний стрибок «ковзаняр»",
+      "garmin_name": "Lateral Leap and Hop",
+      "garmin": {
+        "category": "PLYO",
+        "exercise": "LATERAL_LEAP_AND_HOP"
+      },
+      "catalog": "strength",
+      "pattern": "plyo",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 2,
+      "unit": "reps",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        4,
+        8
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "tempo": "приземлення з утриманням 2 с",
+      "scene": "lateral_hop",
+      "guide": {
+        "why": "Бічна потужність і стабільне приземлення — сноуборд, танці, зміна напрямку.",
+        "setup": "Стань на одну ногу, коліно м’яке.",
+        "move": "Відштовхнись убік і м’яко приземлись на іншу ногу.",
+        "finish": "Утримай рівновагу 2 с, потім стрибок назад. «Кожна сторона» — стрибки в один бік.",
+        "check": [
+          "Тихе приземлення",
+          "Коліно над стопою"
+        ],
+        "mistakes": [
+          "Далеко, але без контролю"
+        ],
+        "easier": "Короткий крок замість стрибка."
+      },
+      "muscles": {
+        "p": [],
+        "s": [
+          "glutes",
+          "quads",
+          "calves"
+        ]
+      },
+      "stress": [
+        "knee",
+        "ankle"
+      ]
+    },
+    "high_knees": {
+      "name": "Ходьба на місці з високим підніманням колін",
+      "garmin_name": "Walking High Knees",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "WALKING_HIGH_KNEES"
+      },
+      "catalog": "strength",
+      "pattern": "warmup",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        45,
+        90
+      ],
+      "step": 15,
+      "next": null,
+      "prev": null,
+      "scene": "native_walking_high_knees",
+      "guide": {
+        "why": "Підняти пульс і температуру м’язів.",
+        "setup": "Стійка рівно.",
+        "move": "Почергово піднімай коліна до рівня таза, руки працюють.",
+        "finish": "Поступово прискорюйся.",
+        "check": [
+          "Корпус рівний"
+        ],
+        "mistakes": [
+          "Нахил корпусу назад",
+          "Удар п’ятою об підлогу — ставай на передню частину стопи"
+        ],
+        "easier": "Нижче коліна."
+      }
+    },
+    "knee_hugs": {
+      "name": "Підтягування коліна до грудей на ходу",
+      "garmin_name": "Walking Knee Hugs",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "WALKING_KNEE_HUGS"
+      },
+      "catalog": "strength",
+      "pattern": "warmup",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        45,
+        90
+      ],
+      "step": 15,
+      "next": null,
+      "prev": null,
+      "scene": "native_walking_knee_hugs",
+      "guide": {
+        "why": "Розігрів сідниць і баланс.",
+        "setup": "Стійка.",
+        "move": "Підтягни коліно руками до грудей на 1 с, зміни ногу.",
+        "finish": "Можна на місці.",
+        "check": [
+          "Опорна нога пряма"
+        ],
+        "mistakes": [
+          "Округлювати спину, тягнучись до коліна",
+          "Хитатися на опорній нозі — дивись у точку попереду"
+        ],
+        "easier": "Тримайся за опору."
+      }
+    },
+    "cat_cow_w": {
+      "name": "Кішка-корова",
+      "garmin_name": "Cat Cow Stretch",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "STRETCH_CAT_COW"
+      },
+      "catalog": "strength",
+      "pattern": "warmup",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 15,
+      "next": null,
+      "prev": null,
+      "scene": "cat",
+      "guide": {
+        "why": "Рухливість хребта.",
+        "setup": "Упор на долонях і колінах.",
+        "move": "Плавно округли спину, потім м’яко прогнись.",
+        "finish": "Рухайся з диханням.",
+        "check": [
+          "Без болю"
+        ],
+        "mistakes": [
+          "Крайні положення силою"
+        ],
+        "easier": "Менша амплітуда."
+      },
+      "mat": true,
+      "stress": [
+        "wrist"
+      ]
+    },
+    "shoulder_circles": {
+      "name": "Кола плечима",
+      "garmin_name": "Shoulder Circles",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "SHOULDER_CIRCLES"
+      },
+      "catalog": "strength",
+      "pattern": "warmup",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        20,
+        45
+      ],
+      "step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "shoulder_circles",
+      "guide": {
+        "why": "Розігрів плечових суглобів перед тягами й жимами.",
+        "setup": "Стань рівно, руки вільно вздовж тіла, шия довга.",
+        "move": "Повільно підніми плечі до вух, відведи їх назад, опусти вниз і повернись уперед — велике плавне коло.",
+        "finish": "Половину часу — кола назад, половину — вперед.",
+        "check": [
+          "Руки розслаблені, рухаються лише плечі",
+          "Дихання спокійне"
+        ],
+        "mistakes": [
+          "Швидкі ривки",
+          "Голова висувається вперед"
+        ],
+        "easier": "Менші кола."
+      }
+    },
+    "thoracic_rot": {
+      "name": "Розворот грудного відділу з упору",
+      "garmin_name": "Thoracic Rotation",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "THORACIC_ROTATION"
+      },
+      "catalog": "strength",
+      "pattern": "warmup",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        5,
+        10
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "scene": "thoracic",
+      "guide": {
+        "why": "Поворот грудного відділу — плечі над головою, скручування в танцях і на дошці.",
+        "setup": "Упор на долонях і колінах, одна рука біля скроні.",
+        "move": "Розверни груди, ведучи лікоть угору.",
+        "finish": "Повільно поверни.",
+        "check": [
+          "Таз нерухомий"
+        ],
+        "mistakes": [
+          "Крутити попереком"
+        ],
+        "easier": "Менша амплітуда."
+      },
+      "mat": true,
+      "stress": [
+        "wrist"
+      ]
+    },
+    "ankle_circles": {
+      "name": "Кола стопою",
+      "garmin_name": "Ankle Circles",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "ANKLE_CIRCLES"
+      },
+      "catalog": "strength",
+      "pattern": "warmup",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        20,
+        40
+      ],
+      "step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "native_ankle_circles",
+      "guide": {
+        "why": "Розігрів гомілкостопів перед стрибками.",
+        "setup": "Сядь на лаву або стань з опорою рукою на стіну, одну стопу трохи підніми.",
+        "move": "Описуй носком великі повільні кола: до себе, назовні, від себе, всередину.",
+        "finish": "Половину часу — в один бік, половину — в інший, потім друга нога.",
+        "check": [
+          "Рухається гомілковостопний суглоб, гомілка нерухома",
+          "Амплітуда без болю"
+        ],
+        "mistakes": [
+          "Крутити всією ногою від коліна",
+          "Поспіх"
+        ],
+        "easier": "Менші кола."
+      }
+    },
+    "stretch_side_lunge": {
+      "name": "Перекат у бічному випаді",
+      "garmin_name": "Side Lunge Stretch",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "STRETCH_SIDE_LUNGE"
+      },
+      "catalog": "strength",
+      "pattern": "warmup",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        20,
+        45
+      ],
+      "step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "native_wide_side_lunge",
+      "guide": {
+        "why": "Привідні м’язи перед бічною роботою.",
+        "setup": "Широка стійка.",
+        "move": "Повільно перекочуйся з боку на бік у неглибокий бічний випад.",
+        "finish": "Затримайся на 1–2 с у кожному боці, рухайся плавно.",
+        "check": [
+          "П’яти на підлозі"
+        ],
+        "mistakes": [
+          "Коліно заходить усередину",
+          "П’ята зігнутої ноги відривається від підлоги"
+        ],
+        "easier": "Менша глибина."
+      },
+      "stress": [
+        "knee"
+      ]
+    },
+    "s_hip_flexor": {
+      "name": "Розтяжка згиначів стегна у випаді",
+      "garmin_name": "Lunging Hip Flexor Stretch",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "STRETCH_LUNGING_HIP_FLEXOR"
+      },
+      "catalog": "strength",
+      "pattern": "stretch",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "hipflex_stand",
+      "guide": {
+        "why": "Згиначі стегна після сидіння, бігу й присідань — стоячи, без килимка.",
+        "setup": "Довгий крок уперед, заднє коліно над підлогою, п’ята задньої ноги вгорі.",
+        "move": "Підкрути таз і подай його трохи вперед до легкого натягу спереду стегна задньої ноги.",
+        "finish": "Дихай рівно, корпус вертикально.",
+        "check": [
+          "Поперек не прогинається",
+          "Переднє коліно над стопою"
+        ],
+        "mistakes": [
+          "Прогин у попереку замість підкручування таза"
+        ],
+        "easier": "Коротший крок."
+      },
+      "stress": [
+        "knee"
+      ]
+    },
+    "s_lat": {
+      "name": "Розтяжка найширших з опорою на лаву",
+      "garmin_name": "Lat Stretch",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "STRETCH_LAT"
+      },
+      "catalog": "strength",
+      "pattern": "stretch",
+      "equipment": [
+        "bench"
+      ],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "lat",
+      "guide": {
+        "why": "Найширші та плечі після тяг.",
+        "setup": "Стань за крок від лави, постав на неї долоні на ширині плечей, руки прямі.",
+        "move": "Відведи таз назад і опусти груди між руками, доки не відчуєш натяг під пахвами й уздовж боків.",
+        "finish": "Тримай заданий час, видихай повільно й на кожному видиху трохи глибше опускай груди.",
+        "check": [
+          "Спина рівна, не округлюється",
+          "Шия продовжує хребет"
+        ],
+        "mistakes": [
+          "Прогин у попереку",
+          "Підняті до вух плечі"
+        ],
+        "easier": "Вища опора або менший нахил."
+      }
+    },
+    "s_calf": {
+      "name": "Розтяжка литки біля стіни",
+      "garmin_name": "Calf Stretch",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "STRETCH_CALF"
+      },
+      "catalog": "strength",
+      "pattern": "stretch",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "calf_stretch",
+      "guide": {
+        "why": "Литки після стрибків.",
+        "setup": "Стань обличчям до стіни, долоні на ній на рівні плечей. Одна нога попереду, друга на великий крок позаду, носки дивляться вперед.",
+        "move": "Зігни переднє коліно й перенось вагу до стіни, задня нога пряма, п’ята на підлозі.",
+        "finish": "Тримай заданий час, потім зміни ногу. Для глибшого м’яза литки трохи зігни заднє коліно на 10–15 с.",
+        "check": [
+          "Задня п’ята притиснута",
+          "Носок задньої ноги дивиться вперед"
+        ],
+        "mistakes": [
+          "Відрив задньої п’яти",
+          "Прогин у попереку"
+        ],
+        "easier": "Менший крок назад."
+      }
+    },
+    "s_hamstring": {
+      "name": "Розтяжка задньої поверхні стегна лежачи",
+      "garmin_name": "Hamstring Stretch",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "STRETCH_HAMSTRING"
+      },
+      "catalog": "strength",
+      "pattern": "stretch",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "hamstring",
+      "guide": {
+        "why": "Задня поверхня стегна після тяг.",
+        "setup": "Ляж на спину, одна нога пряма на підлозі. Другу ногу зігни, обхопи руками стегно ззаду.",
+        "move": "Тримаючи стегно вертикально, повільно випрямляй коліно до легкого натягу (5–6 з 10).",
+        "finish": "Тримай заданий час, дихай рівно, потім інша нога.",
+        "check": [
+          "Таз і поперек на підлозі",
+          "Носок розслаблений або трохи до себе"
+        ],
+        "mistakes": [
+          "Тягнути ногу руками до болю",
+          "Піднімати голову й плечі"
+        ],
+        "easier": "Коліно трохи зігнуте або рушник за стопою."
+      },
+      "mat": true
+    },
+    "s_chest": {
+      "name": "Розтяжка грудних біля одвірка",
+      "garmin_name": "Wall Chest and Shoulder Stretch",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "STRETCH_WALL_CHEST_AND_SHOULDER"
+      },
+      "catalog": "strength",
+      "pattern": "stretch",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "chest",
+      "guide": {
+        "why": "Груди й передня частина плеча після жимів.",
+        "setup": "Передпліччя на одвірку.",
+        "move": "Злегка розверни груди від опори.",
+        "finish": "Тримай заданий час, дихай рівно, потім інша рука.",
+        "check": [
+          "Без болю в плечі"
+        ],
+        "mistakes": [
+          "Прогин у попереку замість розвороту грудей",
+          "Плече тягнеться вперед до вуха"
+        ],
+        "easier": "Лікоть нижче рівня плеча."
+      }
+    },
+    "s_piriformis": {
+      "name": "Розтяжка сідниць лежачи («четвірка»)",
+      "garmin_name": "Lying Piriformis Stretch",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "STRETCH_LYING_PIRIFORMIS"
+      },
+      "catalog": "strength",
+      "pattern": "stretch",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "glute_stretch",
+      "guide": {
+        "why": "Сідниці та зовнішнє обертання стегна.",
+        "setup": "Ляж на спину, обидві стопи на підлозі. Щиколотку однієї ноги поклади на стегно іншої біля коліна.",
+        "move": "Обхопи руками стегно опорної ноги й підтягни її до грудей, доки не відчуєш натяг у сідниці.",
+        "finish": "Тримай заданий час, потім зміни ногу.",
+        "check": [
+          "Голова й плечі лежать на підлозі",
+          "Таз рівний"
+        ],
+        "mistakes": [
+          "Тиснути на коліно зігнутої ноги",
+          "Затримувати дихання"
+        ],
+        "easier": "Опорну стопу лишити на підлозі."
+      },
+      "mat": true
+    },
+    "s_butterfly": {
+      "name": "«Метелик» сидячи",
+      "garmin_name": "Butterfly Stretch",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "STRETCH_BUTTERFLY"
+      },
+      "catalog": "strength",
+      "pattern": "stretch",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "butterfly",
+      "guide": {
+        "why": "Привідні м’язи після бічних випадів.",
+        "setup": "Сядь на підлогу, з’єднай підошви, п’яти ближче до себе. Візьмися руками за стопи.",
+        "move": "Витягнись угору, спина рівна, і дозволь колінам м’яко опускатися в сторони.",
+        "finish": "Тримай заданий час. Для глибшого натягу — нахил уперед від таза з рівною спиною.",
+        "check": [
+          "Спина рівна, не сутулишся",
+          "Натяг у внутрішній поверхні стегна, без болю в колінах"
+        ],
+        "mistakes": [
+          "Тиснути руками на коліна",
+          "Округлювати спину"
+        ],
+        "easier": "П’яти далі від себе або сядь на складений рушник."
+      },
+      "mat": true
+    },
+    "s_childs": {
+      "name": "Поза дитини",
+      "garmin_name": "Child's Pose Stretch",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "STRETCH_CHILDS_POSE"
+      },
+      "catalog": "strength",
+      "pattern": "stretch",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        30,
+        90
+      ],
+      "step": 15,
+      "next": null,
+      "prev": null,
+      "scene": "native_childs_pose",
+      "guide": {
+        "why": "Спокійне завершення, розслаблення спини.",
+        "setup": "Коліна на підлозі.",
+        "move": "Відведи таз до п’ят, руки вперед.",
+        "finish": "Дихай повільно.",
+        "check": [
+          "Таз опускається до п’ят",
+          "Лоб на підлозі або на кулаках",
+          "Плечі розслаблені"
+        ],
+        "mistakes": [
+          "Затримувати дихання",
+          "Тягнутися через біль у колінах"
+        ],
+        "easier": "Подушка між сідницями й п’ятами або коліна ширше."
+      },
+      "mat": true
+    },
+    "y_cat_cow": {
+      "name": "Кішка-корова",
+      "garmin_name": "Cat Cow",
+      "garmin": {
+        "category": "CORE",
+        "exercise": "CAT_COW"
+      },
+      "catalog": "yoga",
+      "pattern": "mobility",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        45,
+        90
+      ],
+      "step": 15,
+      "next": null,
+      "prev": null,
+      "scene": "cat",
+      "guide": {
+        "why": "М’яко розігріти хребет.",
+        "setup": "Упор на долонях і колінах: долоні під плечима, коліна під тазом.",
+        "move": "На видиху округли спину вгору й опусти голову (кішка). На вдиху м’яко прогнись, груди вперед, погляд уперед (корова).",
+        "finish": "Рухайся повільно разом із диханням увесь заданий час.",
+        "check": [
+          "Руки прямі",
+          "Рух іде по всій спині, від таза до шиї"
+        ],
+        "mistakes": [
+          "Різкий прогин у попереку",
+          "Закидання голови назад"
+        ],
+        "easier": "Менша амплітуда."
+      },
+      "mat": true,
+      "stress": [
+        "wrist"
+      ]
+    },
+    "y_side_stretch": {
+      "name": "Нахил убік стоячи",
+      "garmin_name": "Standing Side Stretch",
+      "garmin": {
+        "category": "MOVE",
+        "exercise": "STANDING_SIDE_STRETCH"
+      },
+      "catalog": "yoga",
+      "pattern": "mobility",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        20,
+        45
+      ],
+      "step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "side_stretch",
+      "guide": {
+        "why": "Бічна поверхня тулуба й найширші.",
+        "setup": "Стопи на ширині таза, коліна м’які, руки вгору.",
+        "move": "Тягнись угору й нахиляйся вбік, ніби між двома стінами — без провалу вперед чи назад.",
+        "finish": "Тримай заданий час з рівним диханням, потім інший бік.",
+        "check": [
+          "Обидві стопи рівномірно на підлозі",
+          "Таз не зміщується вперед"
+        ],
+        "mistakes": [
+          "Нахил уперед замість убік",
+          "Затиснута шия"
+        ],
+        "easier": "Одна рука на поясі."
+      }
+    },
+    "y_low_lunge": {
+      "name": "Низький випад з коліном на підлозі",
+      "garmin_name": "Low Lunge with Knee Down",
+      "garmin": {
+        "category": "POSE",
+        "exercise": "LOW_LUNGE_WITH_KNEE_DOWN"
+      },
+      "catalog": "yoga",
+      "pattern": "flex_hip",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "hipflex",
+      "guide": {
+        "why": "Згиначі стегна — довший крок у бігу, свобода таза в танцях.",
+        "setup": "Коліно на м’якій опорі, переднє коліно над стопою.",
+        "move": "Підкрути таз і перемісти його трохи вперед.",
+        "finish": "Тримай натяг 5–6/10, без болю.",
+        "check": [
+          "Поперек не прогинається"
+        ],
+        "mistakes": [
+          "Прогин у попереку",
+          "Переднє коліно заходить усередину"
+        ],
+        "easier": "Менший крок."
+      },
+      "mat": true,
+      "stress": [
+        "knee"
+      ]
+    },
+    "y_wide_side_lunge": {
+      "name": "Широкий бічний випад (утримання)",
+      "garmin_name": "Wide Side Lunge",
+      "garmin": {
+        "category": "POSE",
+        "exercise": "WIDE_SIDE_LUNGE"
+      },
+      "catalog": "yoga",
+      "pattern": "flex_hip",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        20,
+        45
+      ],
+      "step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "native_wide_side_lunge",
+      "guide": {
+        "why": "Привідні м’язи й глибина бічного присіду — сноуборд.",
+        "setup": "Широка стійка.",
+        "move": "Опустись у бічний випад і втримай, пряма нога розтягується.",
+        "finish": "Тримай заданий час, потім інший бік.",
+        "check": [
+          "П’ята зігнутої ноги на підлозі"
+        ],
+        "mistakes": [
+          "Коліно зігнутої ноги заходить усередину",
+          "Округлена спина"
+        ],
+        "easier": "Руки на опорі."
+      },
+      "stress": [
+        "knee"
+      ]
+    },
+    "y_hamstring": {
+      "name": "Розтяжка задньої поверхні стегна лежачи",
+      "garmin_name": "Hamstring Stretch",
+      "garmin": {
+        "category": "MOVE",
+        "exercise": "HAMSTRING_STRETCH"
+      },
+      "catalog": "yoga",
+      "pattern": "flex_ham",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "hamstring",
+      "guide": {
+        "why": "Задня поверхня стегна.",
+        "setup": "Лежачи, руки під стегном.",
+        "move": "Поступово випрямляй коліно до легкого натягу.",
+        "finish": "Тримай заданий час, дихай рівно, потім інша нога.",
+        "check": [
+          "Таз і поперек на підлозі",
+          "Натяг 5–6 з 10, без болю під коліном"
+        ],
+        "mistakes": [
+          "Тягнути ривками"
+        ],
+        "easier": "Коліно трохи зігнуте або рушник за стопою."
+      },
+      "mat": true
+    },
+    "y_piriformis": {
+      "name": "Розтяжка сідниць лежачи («четвірка»)",
+      "garmin_name": "Piriformis Stretch",
+      "garmin": {
+        "category": "MOVE",
+        "exercise": "PIRIFORMIS_STRETCH"
+      },
+      "catalog": "yoga",
+      "pattern": "flex_hip",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "glute_stretch",
+      "guide": {
+        "why": "Сідниці та обертання стегна.",
+        "setup": "Лежачи на спині.",
+        "move": "Щиколотку на протилежне стегно, підтягни опорну ногу до грудей.",
+        "finish": "Тримай заданий час, потім зміни ногу.",
+        "check": [
+          "Голова й плечі лежать на підлозі",
+          "Таз рівний"
+        ],
+        "mistakes": [
+          "Тиснути на коліно зігнутої ноги",
+          "Затримувати дихання"
+        ],
+        "easier": "Опорну стопу лишити на підлозі."
+      },
+      "mat": true
+    },
+    "y_bound_angle": {
+      "name": "«Метелик» (зв’язаний кут)",
+      "garmin_name": "Bound Angle",
+      "garmin": {
+        "category": "POSE",
+        "exercise": "BOUND_ANGLE"
+      },
+      "catalog": "yoga",
+      "pattern": "flex_hip",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        30,
+        75
+      ],
+      "step": 15,
+      "next": null,
+      "prev": null,
+      "scene": "butterfly",
+      "guide": {
+        "why": "Привідні м’язи та тазостегнові.",
+        "setup": "Сидячи, підошви разом.",
+        "move": "Спина рівна, коліна м’яко опускаються.",
+        "finish": "Тримай заданий час. Для глибшого натягу — нахил уперед від таза з рівною спиною.",
+        "check": [
+          "Спина рівна",
+          "Натяг у внутрішній поверхні стегна, без болю в колінах"
+        ],
+        "mistakes": [
+          "Тиснути на коліна руками"
+        ],
+        "easier": "Сядь на складений рушник або п’яти далі від себе."
+      },
+      "mat": true
+    },
+    "y_supine_twist": {
+      "name": "Скручування лежачи",
+      "garmin_name": "Supine Spinal Twist",
+      "garmin": {
+        "category": "POSE",
+        "exercise": "SUPINE_SPINAL_TWIST"
+      },
+      "catalog": "yoga",
+      "pattern": "flex_spine",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "spinal_twist",
+      "guide": {
+        "why": "Обертання хребта, розслаблення попереку.",
+        "setup": "Лежачи на спині, руки в сторони, коліна зігнуті.",
+        "move": "Нахили обидва коліна вбік, плечі на підлозі.",
+        "finish": "Тримай заданий час, повернись через центр і нахили коліна в інший бік.",
+        "check": [
+          "Обидва плечі на підлозі",
+          "Дихання повільне, живіт м’який"
+        ],
+        "mistakes": [
+          "Відривати протилежне плече",
+          "Ривком кидати коліна вбік"
+        ],
+        "easier": "Подушка під коліна."
+      },
+      "mat": true
+    },
+    "y_tree": {
+      "name": "Поза дерева",
+      "garmin_name": "Tree",
+      "garmin": {
+        "category": "POSE",
+        "exercise": "TREE"
+      },
+      "catalog": "yoga",
+      "pattern": "balance",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        20,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "native_tree_pose",
+      "guide": {
+        "why": "Статичний баланс на одній нозі.",
+        "setup": "Стань на одну ногу, погляд у точку.",
+        "move": "Стопу другої ноги постав на гомілку або стегно (не на коліно).",
+        "finish": "Ускладнення пізніше: погляд угору або заплющені очі.",
+        "check": [
+          "Таз рівний"
+        ],
+        "mistakes": [
+          "Стопа на колінному суглобі"
+        ],
+        "easier": "Пальці торкаються підлоги."
+      }
+    },
+    "y_warrior3": {
+      "name": "Поза воїна III",
+      "garmin_name": "Warrior Three",
+      "garmin": {
+        "category": "POSE",
+        "exercise": "WARRIOR_THREE"
+      },
+      "catalog": "yoga",
+      "pattern": "balance",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 2,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        15,
+        40
+      ],
+      "step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "warrior3",
+      "guide": {
+        "why": "Динамічний баланс і задня поверхня ноги — приземлення, танці.",
+        "setup": "Стань на одну ногу, коліно м’яке.",
+        "move": "Нахили корпус уперед і витягни вільну ногу назад — тіло як літера «Т». Руки вперед або на поясі.",
+        "finish": "Тримай таз рівно.",
+        "check": [
+          "Таз не розкривається вбік"
+        ],
+        "mistakes": [
+          "Округлена спина"
+        ],
+        "easier": "Руки на спинці стільця."
+      }
+    },
+    "y_childs": {
+      "name": "Поза дитини",
+      "garmin_name": "Child's",
+      "garmin": {
+        "category": "POSE",
+        "exercise": "CHILDS"
+      },
+      "catalog": "yoga",
+      "pattern": "flex_spine",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        45,
+        90
+      ],
+      "step": 15,
+      "next": null,
+      "prev": null,
+      "scene": "native_childs_pose",
+      "guide": {
+        "why": "Розслаблення наприкінці.",
+        "setup": "Коліна на підлозі.",
+        "move": "Таз до п’ят, руки вперед.",
+        "finish": "Повільне дихання.",
+        "check": [
+          "Таз опускається до п’ят",
+          "Лоб на підлозі або на кулаках",
+          "Плечі розслаблені"
+        ],
+        "mistakes": [
+          "Затримувати дихання",
+          "Тягнутися через біль у колінах"
+        ],
+        "easier": "Подушка між сідницями й п’ятами або коліна ширше."
+      },
+      "mat": true
+    },
+    "wall_slide": {
+      "name": "Ковзання руками по стіні",
+      "garmin_name": "Wall Slide",
+      "garmin": {
+        "category": "LATERAL_RAISE",
+        "exercise": "WALL_SLIDE"
+      },
+      "catalog": "strength",
+      "pattern": "shoulder_health",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        8,
+        15
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "tempo": "3 с угору, 3 с униз",
+      "scene": "wallslide",
+      "guide": {
+        "why": "Постава після сидіння: лопатки вниз, руки над головою без прогину в попереку.",
+        "setup": "Спиною до стіни, п’яти на 10 см від неї, поперек і потилиця біля стіни. Передпліччя на стіні, лікті під 90°.",
+        "move": "Повільно ковзай руками вгору, не відриваючи передпліч і попереку від стіни.",
+        "finish": "Опусти лікті нижче плечей, зводячи лопатки вниз.",
+        "check": [
+          "Поперек не відходить від стіни",
+          "Плечі не тягнуться до вух"
+        ],
+        "mistakes": [
+          "Ривком і без контролю",
+          "Прогин у попереку"
+        ],
+        "easier": "Менша амплітуда."
+      },
+      "muscles": {
+        "p": [],
+        "s": [
+          "shoulders"
+        ]
+      }
+    },
+    "face_pull": {
+      "name": "Тяга каната до обличчя (блок із канатом)",
+      "garmin_name": "Face Pull",
+      "garmin": {
+        "category": "ROW",
+        "exercise": "FACE_PULL"
+      },
+      "catalog": "strength",
+      "pattern": "shoulder_health",
+      "equipment": [
+        "upper_cable",
+        "cable_rope"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "machine",
+      "range": [
+        12,
+        15
+      ],
+      "step": 1,
+      "load_step": 5,
+      "next": null,
+      "prev": null,
+      "tempo": "1 с пауза біля обличчя",
+      "scene": "face_pull",
+      "guide": {
+        "why": "Задні дельти й м’язи-ротатори плеча: постава, здорові плечі для турніка, брусів і віджимань.",
+        "setup": "Блок трохи вище голови, канатна рукоять (або дві одинарні). Візьми канат хватом зверху, відступи на крок-два, руки прямі, стопи на ширині плечей, коліна м’які.",
+        "move": "Тягни канат до обличчя: лікті йдуть високо в сторони й назад, кінці каната розводь біля вух, ніби показуєш біцепси.",
+        "finish": "Пауза 1 с із зведеними лопатками, потім 2 с повертай руки вперед до прямих.",
+        "check": [
+          "Лікті на рівні плечей або трохи вище",
+          "Корпус нерухомий, не відкидаєшся назад",
+          "Шия довга, плечі далеко від вух"
+        ],
+        "mistakes": [
+          "Тягнути до грудей, як звичайну тягу",
+          "Завелика вага — розгойдування корпусом"
+        ],
+        "easier": "−5 кг або менша амплітуда."
+      },
+      "muscles": {
+        "p": [
+          "shoulders"
+        ],
+        "s": [
+          "back"
+        ]
+      }
+    },
+    "cable_row": {
+      "name": "Тяга нижнього блока сидячи",
+      "garmin_name": "Seated Cable Row",
+      "garmin": {
+        "category": "ROW",
+        "exercise": "SEATED_CABLE_ROW"
+      },
+      "catalog": "strength",
+      "pattern": "pull_h",
+      "equipment": [
+        "lower_cable"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "machine",
+      "range": [
+        8,
+        12
+      ],
+      "step": 1,
+      "load_step": 5,
+      "next": null,
+      "prev": null,
+      "tempo": "1 с пауза біля живота",
+      "scene": "cable_row",
+      "guide": {
+        "why": "Горизонтальна тяга: середина спини, лопатки, постава — противага віджиманням і жимам.",
+        "setup": "Сядь на лаву тренажера, стопи на платформі, коліна трохи зігнуті. Вузька рукоять у руках, спина рівна, груди вгору, плечі опущені.",
+        "move": "Тягни рукоять до низу живота: лікті ковзають уздовж тулуба назад, лопатки зводяться.",
+        "finish": "Пауза 1 с, потім 2 с повільно відпускай до прямих рук, не округлюючи спину.",
+        "check": [
+          "Корпус майже нерухомий, нахил не більше ±10°",
+          "Плечі не підіймаються до вух",
+          "Лишається 2 повторення в запасі"
+        ],
+        "mistakes": [
+          "Розгойдування корпусом уперед-назад",
+          "Округлений поперек на поверненні"
+        ],
+        "easier": "−5 кг."
+      },
+      "muscles": {
+        "p": [
+          "back"
+        ],
+        "s": [
+          "biceps"
+        ]
+      }
+    },
+    "back_ext": {
+      "name": "Гіперекстензія на лаві 45°",
+      "garmin_name": "Hyperextension",
+      "garmin": {
+        "category": "HYPEREXTENSION",
+        "exercise": "HYPEREXTENSION"
+      },
+      "catalog": "strength",
+      "pattern": "hinge",
+      "equipment": [
+        "hyperextension_bench"
+      ],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        10,
+        15
+      ],
+      "step": 1,
+      "next": "sl_back_ext",
+      "prev": null,
+      "tempo": "2 с униз, 1 с пауза вгорі",
+      "scene": "back_ext",
+      "guide": {
+        "why": "Сідниці, задня поверхня стегна й розгиначі спини з опорою — безпечна школа нахилу від таза, як у румунській тязі.",
+        "setup": "Валики під ахілами. Висоту подушки підбери так, щоб її верхній край був на 2–3 см нижче кісток таза — таз має вільно згинатися. Руки схрещені на грудях.",
+        "move": "Нахились униз від таза з рівною спиною, доки не відчуєш натяг задньої поверхні стегна (тулуб приблизно перпендикулярно до ніг).",
+        "finish": "Підіймайся, стискаючи сідниці, до прямої лінії «п’яти — таз — голова» і не вище. Пауза 1 с.",
+        "check": [
+          "Рухається таз, спина рівна весь час",
+          "Вгорі тіло — пряма лінія, без прогину в попереку",
+          "Погляд у підлогу, шия продовжує хребет"
+        ],
+        "mistakes": [
+          "Перерозгинання вгорі",
+          "Подушка вище таза — рух іде від попереку",
+          "Ривки з інерцією"
+        ],
+        "easier": "Менша амплітуда або руки вздовж тіла."
+      },
+      "muscles": {
+        "p": [
+          "lower_back",
+          "glutes"
+        ],
+        "s": [
+          "hamstrings"
+        ]
+      },
+      "stress": [
+        "back"
+      ]
+    },
+    "sl_back_ext": {
+      "name": "Гіперекстензія на одній нозі",
+      "garmin_name": "Single-leg Back Extension",
+      "garmin": {
+        "category": "HYPEREXTENSION",
+        "exercise": "SINGLE_LEG_BACK_EXTENSION"
+      },
+      "catalog": "strength",
+      "pattern": "hinge",
+      "equipment": [
+        "hyperextension_bench"
+      ],
+      "calisthenics": true,
+      "level": 2,
+      "unit": "reps",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        6,
+        10
+      ],
+      "step": 1,
+      "next": null,
+      "prev": "back_ext",
+      "tempo": "2 с униз, 1 с пауза вгорі",
+      "scene": "back_ext",
+      "guide": {
+        "why": "Наступний рівень гіперекстензії: кожна сторона окремо, баланс таза — як у бігу й на сноуборді.",
+        "setup": "Як для звичайної гіперекстензії, але одна стопа під валиком, друга нога зігнута й висить вільно.",
+        "move": "Нахились від таза з рівною спиною, таз не перекошується.",
+        "finish": "Підіймись до прямої лінії, стиснувши сідницю опорної ноги. Пауза 1 с. Потім інша нога.",
+        "check": [
+          "Таз рівний, не повертається",
+          "Спина рівна"
+        ],
+        "mistakes": [
+          "Скручування таза",
+          "Перерозгинання вгорі"
+        ],
+        "easier": "Повернись до гіперекстензії на двох ногах."
+      },
+      "muscles": {
+        "p": [
+          "lower_back",
+          "glutes"
+        ],
+        "s": [
+          "hamstrings"
+        ]
+      },
+      "stress": [
+        "back"
+      ]
+    },
+    "preacher_curl": {
+      "name": "Згинання рук з EZ-грифом на лаві Скотта",
+      "garmin_name": "EZ-Bar Preacher Curl",
+      "garmin": {
+        "category": "CURL",
+        "exercise": "EZ_BAR_PREACHER_CURL"
+      },
+      "catalog": "strength",
+      "pattern": "arm_flex",
+      "equipment": [
+        "preacher_bench"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "barbell",
+      "range": [
+        8,
+        12
+      ],
+      "step": 1,
+      "load_step": 2.5,
+      "next": null,
+      "prev": null,
+      "tempo": "3 с униз",
+      "scene": "preacher",
+      "guide": {
+        "why": "Біцепси й сухожилля ліктя: допомагає підтягуванням і тягам, береже лікті від перевантаження.",
+        "setup": "Сядь так, щоб пахви лягли на верхній край подушки, плечі повністю на ній. Хват EZ-грифа на внутрішніх вигинах, ширина плечей. Вага — гриф разом із дисками.",
+        "move": "Зігни руки й підведи гриф до рівня підборіддя. Плечі й лікті притиснуті до подушки.",
+        "finish": "3 с опускай до майже прямих рук — без повного розгинання й без удару внизу.",
+        "check": [
+          "Лікті не відриваються від подушки",
+          "Внизу руки ледь зігнуті",
+          "Зап’ястя рівні"
+        ],
+        "mistakes": [
+          "Повне розгинання з вагою внизу — ризик для ліктя",
+          "Підкидання корпусом"
+        ],
+        "easier": "Легший гриф або −2,5 кг."
+      },
+      "muscles": {
+        "p": [
+          "biceps"
+        ],
+        "s": []
+      }
+    },
+    "shuttle": {
+      "name": "Човниковий біг 10 м",
+      "garmin_name": "Sprint",
+      "garmin": {
+        "category": "RUN",
+        "exercise": "SPRINT"
+      },
+      "catalog": "strength",
+      "pattern": "agility",
+      "equipment": [
+        "open_space"
+      ],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "words": [
+        "відрізок по 10 м",
+        "відрізки по 10 м",
+        "відрізків по 10 м"
+      ],
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        4,
+        6
+      ],
+      "step": 2,
+      "next": null,
+      "prev": null,
+      "tempo": "≈80 % швидкості",
+      "scene": "shuttle",
+      "guide": {
+        "why": "Розгін, гальмування й розворот — реакція й стійкість колін для сноуборду, танців і повсякденних ривків без тривалого бігу.",
+        "setup": "Познач дві лінії на відстані 10 м (рушник, конус, пляшка). Низька стійка: коліна м’які, вага на передній частині стоп, руки зігнуті.",
+        "move": "Розженись до лінії, за 2–3 м до неї гальмуй короткими кроками, присядь, торкнись лінії рукою й розвернись. Один відрізок — 10 м в один бік.",
+        "finish": "Після серії йди пішки назад і відновлюйся до наступної (45–60 с). Розвороти чергуй: то через ліве, то через праве плече.",
+        "check": [
+          "Гальмування низько, коліно над стопою",
+          "Швидкість ≈80 %: техніка важливіша",
+          "Дихання відновилось до наступної серії"
+        ],
+        "mistakes": [
+          "Розворот на прямих ногах",
+          "Біг на максимум у перший тиждень"
+        ],
+        "easier": "Менше відрізків або 70 % швидкості."
+      },
+      "stress": [
+        "knee",
+        "ankle"
+      ]
+    },
+    "bench_bb": {
+      "name": "Жим штанги лежачи",
+      "garmin_name": "Barbell Bench Press",
+      "garmin": {
+        "category": "BENCH_PRESS",
+        "exercise": "BARBELL_BENCH_PRESS"
+      },
+      "catalog": "strength",
+      "pattern": "push_h",
+      "equipment": [
+        "barbell",
+        "bench"
+      ],
+      "calisthenics": false,
+      "level": 2,
+      "unit": "reps",
+      "sides": false,
+      "load": "barbell",
+      "range": [
+        6,
+        10
+      ],
+      "step": 1,
+      "load_step": 2.5,
+      "next": null,
+      "prev": null,
+      "tempo": "2 с униз",
+      "scene": "bench",
+      "guide": {
+        "why": "Важкий горизонтальний жим — альтернатива віджиманням, коли потрібна більша вага.",
+        "setup": "Ляж на лаву, очі під грифом. Лопатки зведені й опущені, стопи на підлозі. Хват трохи ширше плечей. Без страхувальника — лише вага з запасом 3+ повторення.",
+        "move": "Опусти гриф за 2 с до нижньої частини грудей, лікті під кутом ≈45° до тулуба.",
+        "finish": "Вижми вгору до прямих рук над плечима, лопатки лишаються зведеними.",
+        "check": [
+          "Таз і лопатки на лаві",
+          "Гриф торкається грудей м’яко, без відскоку"
+        ],
+        "mistakes": [
+          "Лікті розведені на 90°",
+          "Відрив таза від лави"
+        ],
+        "easier": "Віджимання або −5 кг."
+      },
+      "muscles": {
+        "p": [
+          "chest"
+        ],
+        "s": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "stress": [
+        "shoulder"
+      ]
+    },
+    "plank_arm_raise": {
+      "name": "Планка з почерговим підйомом руки",
+      "garmin_name": "Plank with Arm Raise",
+      "garmin": {
+        "category": "PLANK",
+        "exercise": "PLANK_WITH_ARM_RAISE"
+      },
+      "catalog": "strength",
+      "pattern": "core_anti_rot",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        5,
+        10
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "tempo": "2 с рука попереду, сідниці й прес стиснуті",
+      "scene": "plank_reach",
+      "guide": {
+        "why": "Протидія скручуванню без тренажера: корпус і таз не повертаються, коли одна рука відривається від підлоги — стабільність для сноуборду, танців і бігу.",
+        "setup": "Упор на прямих руках: долоні під плечима, стопи трохи ширше плечей, тіло — пряма лінія від п’ят до голови.",
+        "move": "Витягни одну руку вперед на рівні плеча й утримай 2 с. Таз не хитається й не повертається.",
+        "finish": "Поверни руку на підлогу й повтори іншою. Задане число — на кожну руку.",
+        "check": [
+          "Таз рівний, як склянка води на попереку",
+          "Плечі над долонями",
+          "Дихання не затримуєш"
+        ],
+        "mistakes": [
+          "Таз піднімається або повертається",
+          "Стопи разом — так важче втримати рівновагу на першому етапі"
+        ],
+        "easier": "З колін або стопи ширше."
+      },
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": [
+          "shoulders"
+        ]
+      },
+      "stress": [
+        "wrist"
+      ]
+    },
+    "step_up": {
+      "name": "Зашагування на лаву",
+      "garmin_name": "Step-up",
+      "garmin": {
+        "category": "SQUAT",
+        "exercise": "STEP_UP"
+      },
+      "catalog": "strength",
+      "pattern": "lunge",
+      "equipment": [
+        "bench"
+      ],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        10,
+        20
+      ],
+      "step": 2,
+      "next": null,
+      "prev": null,
+      "tempo": "рівний ритм ≈1 крок на секунду",
+      "scene": "step_up",
+      "guide": {
+        "why": "Кардіо без бігу й без орбітрека: великі м’язи ніг працюють безперервно, пульс росте плавно, удару для суглобів майже немає.",
+        "setup": "Стійка лава або куб для стрибків (найнижча сторона, до 45–50 см). Стань за пів кроку, корпус рівно, руки вільно працюють.",
+        "move": "Постав усю стопу на лаву, підіймись, випрямивши ногу, приставь другу. Так само спустись: спершу ведуча нога, потім друга.",
+        "finish": "Ведучу ногу міняй щохвилини. Темп — розмовний: можеш говорити повними реченнями.",
+        "check": [
+          "Уся стопа на лаві, п’ята не звисає",
+          "Коліно дивиться в напрямку носка",
+          "Відштовхуєшся ногою на лаві, а не задньою"
+        ],
+        "mistakes": [
+          "Стрибати з лави вниз",
+          "Нахилятися корпусом уперед замість роботи ноги"
+        ],
+        "easier": "Нижча сходинка або повільніший ритм."
+      },
+      "muscles": {
+        "p": [
+          "quads",
+          "glutes"
+        ],
+        "s": []
+      },
+      "stress": [
+        "knee"
+      ]
+    },
+    "box_jump": {
+      "name": "Стрибок на куб",
+      "garmin_name": "Box Jump",
+      "garmin": {
+        "category": "PLYO",
+        "exercise": "BOX_JUMP"
+      },
+      "catalog": "strength",
+      "pattern": "plyo",
+      "equipment": [
+        "plyo_box"
+      ],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        3,
+        5
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "tempo": "кожен стрибок окремо, униз — кроком",
+      "scene": "box_jump",
+      "guide": {
+        "why": "Вибухова сила ніг і м’яке приземлення: старт, стрибки, сноуборд, танці. Куб зменшує удар — приземляєшся вище, ніж відштовхувався.",
+        "setup": "Найнижча сторона куба (на старті — висота, на яку приземляєшся в напівприсід, а не в глибокий присід). Стань за 20–30 см від куба, стопи на ширині таза.",
+        "move": "Швидко присядь на чверть із замахом рук назад і вибухово стрибни вперед-угору, руки летять уперед. Приземлись на всю стопу в м’який напівприсід, коліна над носками.",
+        "finish": "Випрямись на кубі й зійди кроком униз (не стрибай вниз). Кожен стрибок — окремо, з паузою 5–10 с.",
+        "check": [
+          "Приземлення тихе й м’яке",
+          "Коліна не заходять усередину",
+          "Після стрибка стоїш рівно, без втрати рівноваги"
+        ],
+        "mistakes": [
+          "Стрибати вниз з куба",
+          "Завеликий куб — приземлення в глибокий присід",
+          "Стрибки серією на втомі"
+        ],
+        "easier": "Нижча висота або стрибок угору на місці з м’яким приземленням."
+      },
+      "muscles": {
+        "p": [],
+        "s": [
+          "quads",
+          "glutes",
+          "calves"
+        ]
+      },
+      "stress": [
+        "knee",
+        "ankle"
+      ]
+    },
+    "db_face_pull": {
+      "name": "Тяга гантелей до обличчя з ротацією, лежачи на лаві",
+      "garmin_name": "Dumbbell Face Pull with External Rotation",
+      "garmin": {
+        "category": "SHOULDER_STABILITY",
+        "exercise": "DUMBBELL_FACE_PULL_WITH_EXTERNAL_ROTATION"
+      },
+      "catalog": "strength",
+      "pattern": "shoulder_health",
+      "equipment": [
+        "dumbbells",
+        "bench"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "each_dumbbell",
+      "range": [
+        10,
+        15
+      ],
+      "step": 1,
+      "load_step": 1,
+      "next": null,
+      "prev": null,
+      "tempo": "1 с пауза вгорі, 2 с униз",
+      "scene": "db_face_pull",
+      "guide": {
+        "why": "Задні дельти й ротатори плеча — те саме, що тяга каната до обличчя, але з легкими гантелями. Постава й здорові плечі для турніка, брусів і віджимань.",
+        "setup": "Ляж на лаву обличчям униз, груди трохи за краєм або на лаві, голова рівно. Гантелі 2–3 кг висять на прямих руках під плечима, хват зверху.",
+        "move": "Розведи лікті в сторони до рівня плечей (кут у лікті ~90°), потім поверни передпліччя вперед, до голови, — гантелі біля вух, як «покажи біцепси» лежачи.",
+        "finish": "Пауза 1 с із зведеними лопатками, 2 с повільно в зворотному порядку до прямих рук.",
+        "check": [
+          "Лікті на рівні плечей, не нижче",
+          "Шия довга, плечі далеко від вух",
+          "Рух без ривка, вага легка"
+        ],
+        "mistakes": [
+          "Тягнути лікті до таза, як у тязі",
+          "Закидати голову назад",
+          "Завелика вага — лікті падають"
+        ],
+        "easier": "Без гантелей або по 1 кг; лише перша частина — лікті в сторони."
+      },
+      "muscles": {
+        "p": [
+          "shoulders"
+        ],
+        "s": [
+          "back"
+        ]
+      }
+    },
+    "pullup_feet": {
+      "name": "Підтягування з опорою ногами на куб",
+      "garmin_name": "Pull-up",
+      "garmin": {
+        "category": "PULL_UP",
+        "exercise": "PULL_UP"
+      },
+      "catalog": "strength",
+      "pattern": "pull_v",
+      "equipment": [
+        "pullup_bar"
+      ],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        4,
+        8
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "tempo": "ноги допомагають рівно стільки, скільки треба; 2 с униз",
+      "scene": "pullup_feet",
+      "guide": {
+        "why": "Повне підтягування з частковою допомогою ніг: спина й руки працюють у всій амплітуді. Разом із повільним опусканням — найкоротший шлях до першого підтягування.",
+        "setup": "Куб (або лава) під турніком трохи попереду. Візьмися хватом трохи ширше плечей, стопи на кубі, коліна зігнуті — руки прямі.",
+        "move": "Тягни лікті вниз до ребер, груди до перекладини. Ноги підштовхують лише настільки, щоб дійти до підборіддя над перекладиною.",
+        "finish": "Опускайся 2 с до прямих рук, ноги м’яко приймають вагу. Що менше допомагають ноги — то ближче повне підтягування.",
+        "check": [
+          "Підборіддя над перекладиною",
+          "Унизу руки прямі, плечі не біля вух",
+          "Ноги — помічники, а не двигун"
+        ],
+        "mistakes": [
+          "Вистрибувати ногами",
+          "Половинна амплітуда",
+          "Висіти на розслаблених плечах"
+        ],
+        "easier": "Сильніше допомагай ногами або 1–2 повторення менше."
+      },
+      "muscles": {
+        "p": [
+          "back"
+        ],
+        "s": [
+          "biceps"
+        ]
+      },
+      "stress": [
+        "shoulder"
+      ]
+    },
+    "tm_run": {
+      "name": "Легкий біг на доріжці",
+      "garmin_name": "Run",
+      "garmin": {
+        "category": "RUN",
+        "exercise": "RUN"
+      },
+      "catalog": "strength",
+      "pattern": "run",
+      "equipment": [
+        "treadmill"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        60,
+        300
+      ],
+      "step": 30,
+      "next": null,
+      "prev": null,
+      "tempo": "розмовний темп, нахил 1 %",
+      "scene": "tm_run",
+      "guide": {
+        "why": "Повертає біг поступово: сухожилля, литки й стопи звикають до ударного навантаження швидше, ніж до безперервного бігу, а серце й так натреноване орбітреком і велосипедом.",
+        "setup": "Нахил 1 % (ближче до бігу надворі). Ключ безпеки — на одяг. Стань на бічні рейки, увімкни доріжку на ходьбу й лише тоді зійди на полотно.",
+        "move": "Короткі часті кроки (≈160–175 за хвилину), стопа ставиться під таз, а не далеко попереду. Корпус рівно, легкий нахил уперед від щиколоток, руки зігнуті ≈90° і працюють уздовж тіла.",
+        "finish": "Перемикай швидкість кнопками заздалегідь, наприкінці відрізка. Біжи в середині полотна, ближче до табло.",
+        "check": [
+          "Можеш говорити реченнями",
+          "Крок тихий, без гупання",
+          "Плечі й кисті розслаблені"
+        ],
+        "mistakes": [
+          "Тримати поручні під час бігу",
+          "Задовгий крок із приземленням на п’яту попереду тіла",
+          "Бігти швидше, ніж розмовний темп"
+        ],
+        "easier": "Повільніше (6–7 км/год) або коротший біговий відрізок — 30 с."
+      },
+      "stress": [
+        "knee",
+        "ankle"
+      ]
+    },
+    "tm_walk": {
+      "name": "Швидка ходьба на доріжці",
+      "garmin_name": "Walk",
+      "garmin": {
+        "category": "RUN",
+        "exercise": "WALK"
+      },
+      "catalog": "strength",
+      "pattern": "run",
+      "equipment": [
+        "treadmill"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        60,
+        600
+      ],
+      "step": 60,
+      "next": null,
+      "prev": null,
+      "tempo": "5–6 км/год",
+      "scene": "tm_walk",
+      "guide": {
+        "why": "Розминка, заминка й активне відновлення між біговими відрізками: пульс знижується, а ноги не зупиняються.",
+        "setup": "Та сама доріжка й той самий нахил, швидкість 5–6 км/год.",
+        "move": "Крок з п’яти на носок, руки працюють, корпус рівно. Дихання заспокоюється до наступного бігового відрізка.",
+        "finish": "За 5–10 с до бігового відрізка додай швидкість кнопкою.",
+        "check": [
+          "Дихання відновлюється",
+          "Не тримаєшся за поручні"
+        ],
+        "mistakes": [
+          "Повна зупинка між відрізками",
+          "Ходьба, нахилившись на поручні"
+        ],
+        "easier": "Повільніше, 4–5 км/год."
+      }
+    },
+    "row_erg": {
+      "name": "Гребний тренажер",
+      "garmin_name": "Indoor Row",
+      "garmin": {
+        "category": "ROW",
+        "exercise": "INDOOR_ROW"
+      },
+      "catalog": "strength",
+      "pattern": "row_cardio",
+      "equipment": [
+        "rower"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        60,
+        1800
+      ],
+      "step": 60,
+      "next": null,
+      "prev": null,
+      "tempo": "20–24 гребки/хв, ритм 1 : 2",
+      "scene": "row_erg",
+      "guide": {
+        "why": "Аеробна база для всього тіла без ударів: ноги, сідниці, спина й руки працюють разом. Для сноуборду, бігу й повсякденних нахилів — витривалість задньої поверхні тіла.",
+        "setup": "Стопи в упорах, ремінь через найширшу частину стопи. Заслінка на кожусі — у середньому положенні, не на максимум. Хват зверху, кисті рівні.",
+        "move": "Гребок: ноги → корпус → руки. Відштовхнись ногами, потім відхились до «11 години» й дотягни рукоять до нижніх ребер. Назад: руки → корпус → ноги — руки випрямились, корпус нахилився вперед, лише тоді коліна згинаються.",
+        "finish": "Ритм 1 : 2 — швидко тягнеш, удвічі повільніше повертаєшся. Темп 20–24 гребки за хвилину.",
+        "check": [
+          "Спина рівна, плечі опущені",
+          "Рукоять іде по прямій, над колінами на поверненні",
+          "Можеш говорити реченнями"
+        ],
+        "mistakes": [
+          "Тягнути руками раніше, ніж випрямились ноги",
+          "Згинати коліна, поки рукоять ще перед ними",
+          "Сильно відхилятися назад або горбитися на захопленні"
+        ],
+        "easier": "Тільки руки й корпус (ноги прямі) — 1 хв, потім повний гребок."
+      },
+      "stress": [
+        "back"
+      ]
+    },
+    "jumping_jacks": {
+      "name": "Стрибки «джампінг-джек»",
+      "garmin_name": "Jumping Jacks",
+      "garmin": {
+        "category": "CARDIO",
+        "exercise": "JUMPING_JACKS"
+      },
+      "catalog": "strength",
+      "pattern": "warmup",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "jacks",
+      "guide": {
+        "why": "Швидко піднімає пульс і температуру тіла, будить литки й плечі.",
+        "setup": "Стопи разом, руки вздовж тіла.",
+        "move": "Стрибком ноги ширше плечей і руки через сторони вгору, стрибком — назад.",
+        "finish": "Легко на передній частині стопи, коліна м’які.",
+        "check": [
+          "Приземлення тихе",
+          "Руки повністю вгору"
+        ],
+        "mistakes": [
+          "Жорстке приземлення на прямі ноги"
+        ],
+        "easier": "Без стрибка: крок убік почергово й руки вгору."
+      },
+      "stress": [
+        "knee",
+        "ankle"
+      ]
+    },
+    "high_kicks": {
+      "name": "Махи прямою ногою вперед на ходу",
+      "garmin_name": "Walking High Kicks",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "WALKING_HIGH_KICKS"
+      },
+      "catalog": "strength",
+      "pattern": "warmup",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "high_kicks",
+      "guide": {
+        "why": "Динамічно розтягує задню поверхню стегна й будить згиначі стегна перед бігом, присіданнями й тягою.",
+        "setup": "Стійка, руки вперед на рівні плечей.",
+        "move": "Крок і мах прямою ногою вгору до протилежної руки, далі крок і мах іншою.",
+        "finish": "Амплітуда росте поступово, корпус рівний.",
+        "check": [
+          "Опорна нога пряма",
+          "Спина не горбиться"
+        ],
+        "mistakes": [
+          "Згинати опорне коліно",
+          "Різко закидати ногу з першого повтору"
+        ],
+        "easier": "Нижче: мах до висоти таза."
+      }
+    },
+    "inchworm": {
+      "name": "«Гусениця»: руками до планки й назад",
+      "garmin_name": "Inchworm",
+      "garmin": {
+        "category": "CORE",
+        "exercise": "INCHWORM"
+      },
+      "catalog": "strength",
+      "pattern": "warmup",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "inchworm",
+      "guide": {
+        "why": "Розминає задню поверхню ніг, плечі й корпус за один рух — добре перед тягою й підтягуваннями.",
+        "setup": "Стійка, ноги на ширині таза.",
+        "move": "Нахил, долоні на підлогу. Переступай руками вперед до планки, пауза, і назад до стоп. Випрямись.",
+        "finish": "Ноги майже прямі, у планці таз не провисає.",
+        "check": [
+          "Тіло в планці — пряма лінія",
+          "Рухи плавні"
+        ],
+        "mistakes": [
+          "Провисання попереку в планці",
+          "Ривком випрямлятися"
+        ],
+        "easier": "Коліна зігнуті під час нахилу."
+      },
+      "stress": [
+        "wrist"
+      ]
+    },
+    "lunge_twist": {
+      "name": "Випад із розворотом до стелі",
+      "garmin_name": "Lunge with Spinal Twist",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "STRETCH_LUNGE_WITH_SPINAL_TWIST"
+      },
+      "catalog": "strength",
+      "pattern": "warmup",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "lunge_twist",
+      "guide": {
+        "why": "Відкриває згиначі стегна, задню поверхню стегна й грудний відділ одночасно — одна з найкорисніших вправ розминки.",
+        "setup": "Глибокий випад, обидві долоні біля передньої стопи.",
+        "move": "Розверни груди й веди зовнішню руку до стелі, погляд за рукою. Поверни руку вниз і зміни ногу.",
+        "finish": "Задня нога пряма, коліно над підлогою.",
+        "check": [
+          "Розворот іде від грудей, не від попереку",
+          "Переднє коліно над стопою"
+        ],
+        "mistakes": [
+          "Опускати заднє коліно на підлогу",
+          "Крутити тільки рукою"
+        ],
+        "easier": "Заднє коліно на підлозі (на килимку)."
+      },
+      "stress": [
+        "knee"
+      ]
+    },
+    "reach_sky": {
+      "name": "Нахил із розворотом руки до стелі",
+      "garmin_name": "Bent Over Reach to Sky",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "BENT_OVER_REACH_TO_SKY"
+      },
+      "catalog": "strength",
+      "pattern": "warmup",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "reach_sky",
+      "guide": {
+        "why": "Рухливість грудного відділу в нахилі — плечі й спина готові до тяг і підтягувань.",
+        "setup": "Стопи ширше плечей, нахил від таза з рівною спиною.",
+        "move": "Одна рука тягнеться до підлоги, друга розкриває груди до стелі. Почергово.",
+        "finish": "Таз нерухомий, коліна злегка зігнуті.",
+        "check": [
+          "Спина рівна",
+          "Погляд за верхньою рукою"
+        ],
+        "mistakes": [
+          "Горбитися в нахилі",
+          "Розгойдувати таз"
+        ],
+        "easier": "Менший нахил, руки на стегнах."
+      }
+    },
+    "leg_swings": {
+      "name": "Махи ногою вперед-назад",
+      "garmin_name": "Forward and Backward Leg Swings",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "FORWARD_AND_BACKWARD_LEG_SWINGS"
+      },
+      "catalog": "strength",
+      "pattern": "warmup",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "leg_swings",
+      "guide": {
+        "why": "Динамічна рухливість кульшового суглоба перед випадами, бігом і стрибками.",
+        "setup": "Стоячи рівно, за потреби тримайся рукою за опору.",
+        "move": "Вільна нога махом уперед і назад, амплітуда росте поступово. Потім інша нога.",
+        "finish": "Корпус не гойдається, опорне коліно м’яке.",
+        "check": [
+          "Таз рівний",
+          "Рух від стегна, не від попереку"
+        ],
+        "mistakes": [
+          "Прогинатися в попереку на маху назад"
+        ],
+        "easier": "Менша амплітуда."
+      }
+    },
+    "leg_swings_side": {
+      "name": "Махи ногою вбік",
+      "garmin_name": "Side to Side Leg Swings",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "SIDE_TO_SIDE_LEG_SWINGS"
+      },
+      "catalog": "strength",
+      "pattern": "warmup",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "leg_swings_side",
+      "guide": {
+        "why": "Привідні й відвідні м’язи стегна — для бічних рухів у сноуборді, танцях і бічних випадах.",
+        "setup": "Стоячи рівно, обличчям до опори або руки на поясі.",
+        "move": "Нога махом поперед тіла вбік і назовні, амплітуда росте поступово. Потім інша нога.",
+        "finish": "Таз і плечі дивляться вперед.",
+        "check": [
+          "Опорна стопа повністю на підлозі"
+        ],
+        "mistakes": [
+          "Розвертати таз за ногою"
+        ],
+        "easier": "Менша амплітуда."
+      }
+    },
+    "arm_circles": {
+      "name": "Кола прямими руками",
+      "garmin_name": "Arm Circles",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "ARM_CIRCLES"
+      },
+      "catalog": "strength",
+      "pattern": "warmup",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        20,
+        45
+      ],
+      "step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "arm_circles",
+      "guide": {
+        "why": "Розігріває плечові суглоби в усіх напрямках перед жимами, тягами й висом.",
+        "setup": "Стійка, руки вздовж тіла.",
+        "move": "Великі кола прямими руками вперед, потім назад.",
+        "finish": "Плечі опущені, корпус нерухомий.",
+        "check": [
+          "Кола великі й плавні"
+        ],
+        "mistakes": [
+          "Підіймати плечі до вух"
+        ],
+        "easier": "Менші кола."
+      }
+    },
+    "cobra_w": {
+      "name": "«Кобра» — прогин лежачи",
+      "garmin_name": "Cobra Stretch",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "STRETCH_COBRA"
+      },
+      "catalog": "strength",
+      "pattern": "warmup",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "cobra",
+      "guide": {
+        "why": "М’який прогин — противага сидінню й скручуванням, мобілізує поперек і грудний відділ.",
+        "setup": "Лежачи на животі, долоні біля грудей.",
+        "move": "Повільно випрямляй руки, піднімаючи груди. Таз лишається на підлозі.",
+        "finish": "Плечі вниз від вух, прогин без болю.",
+        "check": [
+          "Таз на підлозі",
+          "Шия продовжує хребет"
+        ],
+        "mistakes": [
+          "Задирати голову",
+          "Прогинатися через біль у попереку"
+        ],
+        "easier": "«Сфінкс»: спертися на передпліччя."
+      },
+      "mat": true
+    },
+    "s_hamstring_stand": {
+      "name": "Розтяжка задньої поверхні стегна з п’ятою на лаві",
+      "garmin_name": "Standing Hamstring Stretch",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "STANDING_HAMSTRING_STRETCH"
+      },
+      "catalog": "strength",
+      "pattern": "stretch",
+      "equipment": [
+        "bench"
+      ],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "hamstring_stand",
+      "guide": {
+        "why": "Задня поверхня стегна після тяг і бігу — без килимка.",
+        "setup": "П’ята на лаві, нога пряма, носок на себе.",
+        "move": "Нахились від таза з рівною спиною до легкого натягу.",
+        "finish": "Дихай рівно, не пружинь.",
+        "check": [
+          "Спина рівна",
+          "Опорна нога пряма"
+        ],
+        "mistakes": [
+          "Тягнутися горблячись"
+        ],
+        "easier": "Нижча опора."
+      }
+    },
+    "s_quad": {
+      "name": "Розтяжка передньої поверхні стегна стоячи",
+      "garmin_name": "Quad Stretch",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "STRETCH_QUAD"
+      },
+      "catalog": "strength",
+      "pattern": "stretch",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "quad_stand",
+      "guide": {
+        "why": "Передня поверхня стегна після випадів, присідань і стрибків.",
+        "setup": "Стоячи на одній нозі, за потреби тримайся за опору.",
+        "move": "Візьми стопу рукою й підтягни п’яту до сідниці. Коліна поруч, таз підкручений.",
+        "finish": "Тримай 30 с, дихай рівно.",
+        "check": [
+          "Коліна поруч",
+          "Поперек не прогинається"
+        ],
+        "mistakes": [
+          "Відводити коліно назад або вбік"
+        ],
+        "easier": "Тримайся за опору."
+      },
+      "stress": [
+        "knee"
+      ]
+    },
+    "woodchop": {
+      "name": "«Дроворуб» на верхньому блоці",
+      "garmin_name": "Cable Woodchop",
+      "garmin": {
+        "category": "CHOP",
+        "exercise": "CABLE_WOODCHOP"
+      },
+      "catalog": "strength",
+      "pattern": "core_rotation",
+      "equipment": [
+        "upper_cable"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "reps",
+      "sides": true,
+      "load": "machine",
+      "range": [
+        8,
+        12
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "scene": "woodchop",
+      "guide": {
+        "why": "Обертальна сила корпусу: передає зусилля від ніг до рук — для сноуборду, танців і будь-яких ривків убік.",
+        "setup": "Стань боком до верхнього блока, канат або рукоять обома руками, стопи ширше плечей.",
+        "move": "Прямими руками тягни по діагоналі донизу через тіло до протилежного стегна, розвертаючись від стоп і таза. Назад повільно, 2 с.",
+        "finish": "Руки прямі, рух іде від корпусу.",
+        "check": [
+          "Розворот від стоп і таза",
+          "Повільне повернення"
+        ],
+        "mistakes": [
+          "Тягнути зігнутими руками",
+          "Скручувати тільки поперек"
+        ],
+        "easier": "Менша вага або менша амплітуда."
+      },
+      "load_step": 5,
+      "tempo": "1 с униз, 2 с назад",
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": []
+      },
+      "stress": [
+        "back"
+      ]
+    },
+    "suitcase_march": {
+      "name": "Марш на місці з гантеллю в одній руці",
+      "garmin_name": "Farmer’s Walk",
+      "garmin": {
+        "category": "CARRY",
+        "exercise": "FARMERS_WALK"
+      },
+      "catalog": "strength",
+      "pattern": "carry",
+      "equipment": [
+        "dumbbells"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "one_dumbbell",
+      "range": [
+        20,
+        45
+      ],
+      "step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "suitcase_march",
+      "guide": {
+        "why": "Бічна стабільність корпусу й хват: тіло не дає себе нахилити — як у житті з сумкою в одній руці.",
+        "setup": "Гантель в одній руці збоку, плечі рівні.",
+        "move": "Повільний марш на місці, коліна до рівня таза. Корпус не нахиляється до гантелі. Потім інша рука.",
+        "finish": "Дихай рівно, лопатки зібрані.",
+        "check": [
+          "Плечі на одному рівні",
+          "Корпус вертикально"
+        ],
+        "mistakes": [
+          "Нахилятися в бік гантелі",
+          "Піднімати плече з гантеллю"
+        ],
+        "easier": "Легша гантель або просто стояти з нею."
+      },
+      "tempo": "прес напружений, як перед ударом",
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": []
+      }
+    },
+    "y_thread_needle": {
+      "name": "Нитка в голку",
+      "garmin_name": "Thread the Needle",
+      "garmin": {
+        "category": "POSE",
+        "exercise": "THREAD_THE_NEEDLE"
+      },
+      "catalog": "yoga",
+      "pattern": "mobility",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "thread_needle",
+      "guide": {
+        "why": "Розкручує грудний відділ і розтягує задню частину плеча.",
+        "setup": "Упор на долонях і колінах.",
+        "move": "Просунь руку під тулуб до протилежного боку, плече й скроня до килимка. Тримай, потім розкрий руку до стелі.",
+        "finish": "Таз над колінами, дихай у лопатку.",
+        "check": [
+          "Таз не зсувається вбік"
+        ],
+        "mistakes": [
+          "Тиснути вагою на шию"
+        ],
+        "easier": "Менша амплітуда, без опускання плеча."
+      },
+      "mat": true,
+      "stress": [
+        "wrist"
+      ]
+    },
+    "y_downdog": {
+      "name": "Собака мордою вниз",
+      "garmin_name": "Downward Facing Dog",
+      "garmin": {
+        "category": "POSE",
+        "exercise": "DOWNWARD_FACING_DOG"
+      },
+      "catalog": "yoga",
+      "pattern": "mobility",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "downdog",
+      "guide": {
+        "why": "Задня поверхня ніг, литки, плечі й хребет одночасно — класика для розминки й відновлення.",
+        "setup": "Планка або упор на колінах.",
+        "move": "Відведи таз угору й назад — перевернута «V». Долоні тиснуть у підлогу, п’яти тягнуться вниз, можна по черзі згинати коліна.",
+        "finish": "Спина довга, голова між руками.",
+        "check": [
+          "Спина рівна, а не кругла",
+          "Плечі від вух"
+        ],
+        "mistakes": [
+          "Округлювати спину заради п’ят на підлозі"
+        ],
+        "easier": "Коліна зігнуті."
+      },
+      "mat": true,
+      "stress": [
+        "shoulder",
+        "wrist"
+      ]
+    },
+    "y_sphinx": {
+      "name": "Сфінкс",
+      "garmin_name": "Sphinx",
+      "garmin": {
+        "category": "POSE",
+        "exercise": "SPHINX"
+      },
+      "catalog": "yoga",
+      "pattern": "mobility",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        30,
+        60
+      ],
+      "step": 10,
+      "next": null,
+      "prev": null,
+      "scene": "sphinx",
+      "guide": {
+        "why": "М’який прогин на передпліччях — противага сидінню.",
+        "setup": "Лежачи на животі.",
+        "move": "Лікті під плечима, передпліччя на підлозі. Груди вперед і вгору, таз лежить.",
+        "finish": "Плечі вниз, повільне дихання.",
+        "check": [
+          "Поперек без болю"
+        ],
+        "mistakes": [
+          "Провалюватися в плечах"
+        ],
+        "easier": "Лікті трохи далі вперед."
+      },
+      "mat": true
+    },
+    "row_arms": {
+      "name": "Гребний тренажер: лише руки",
+      "garmin_name": "Indoor Row",
+      "garmin": {
+        "category": "ROW",
+        "exercise": "INDOOR_ROW"
+      },
+      "catalog": "strength",
+      "pattern": "row_cardio",
+      "equipment": [
+        "rower"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        60,
+        1800
+      ],
+      "step": 60,
+      "next": null,
+      "prev": null,
+      "tempo": "легко, 18–22 гребки/хв",
+      "scene": "row_arms",
+      "guide": {
+        "why": "Перший крок школи гребка: руки працюють в кінці гребка, а не на початку.",
+        "setup": "Стопи в упорах, ремінь через найширшу частину стопи. Заслінка на кожусі — у середньому положенні, не на максимум. Хват зверху, кисті рівні.",
+        "move": "Ноги прямі, корпус злегка відхилений. Рукоять до нижніх ребер і назад, лише руками.",
+        "finish": "Ритм 1 : 2 — швидко тягнеш, удвічі повільніше повертаєшся. Темп 20–24 гребки за хвилину.",
+        "check": [
+          "Спина рівна, плечі опущені",
+          "Рукоять іде по прямій, над колінами на поверненні",
+          "Можеш говорити реченнями"
+        ],
+        "mistakes": [
+          "Тягнути руками раніше, ніж випрямились ноги",
+          "Згинати коліна, поки рукоять ще перед ними",
+          "Сильно відхилятися назад або горбитися на захопленні"
+        ],
+        "easier": "Повільніше й легше."
+      },
+      "stress": [
+        "back"
+      ]
+    },
+    "row_body": {
+      "name": "Гребний тренажер: руки й корпус",
+      "garmin_name": "Indoor Row",
+      "garmin": {
+        "category": "ROW",
+        "exercise": "INDOOR_ROW"
+      },
+      "catalog": "strength",
+      "pattern": "row_cardio",
+      "equipment": [
+        "rower"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        60,
+        1800
+      ],
+      "step": 60,
+      "next": null,
+      "prev": null,
+      "tempo": "легко, 18–22 гребки/хв",
+      "scene": "row_body",
+      "guide": {
+        "why": "Другий крок: корпус хитається, руки тягнуть у кінці.",
+        "setup": "Стопи в упорах, ремінь через найширшу частину стопи. Заслінка на кожусі — у середньому положенні, не на максимум. Хват зверху, кисті рівні.",
+        "move": "Ноги прямі. Корпус від «1 години» до «11 години», руки тягнуть у кінці; назад — руки, потім корпус.",
+        "finish": "Ритм 1 : 2 — швидко тягнеш, удвічі повільніше повертаєшся. Темп 20–24 гребки за хвилину.",
+        "check": [
+          "Спина рівна, плечі опущені",
+          "Рукоять іде по прямій, над колінами на поверненні",
+          "Можеш говорити реченнями"
+        ],
+        "mistakes": [
+          "Тягнути руками раніше, ніж випрямились ноги",
+          "Згинати коліна, поки рукоять ще перед ними",
+          "Сильно відхилятися назад або горбитися на захопленні"
+        ],
+        "easier": "Повільніше й легше."
+      },
+      "stress": [
+        "back"
+      ]
+    },
+    "row_half": {
+      "name": "Гребний тренажер: пів-гребка",
+      "garmin_name": "Indoor Row",
+      "garmin": {
+        "category": "ROW",
+        "exercise": "INDOOR_ROW"
+      },
+      "catalog": "strength",
+      "pattern": "row_cardio",
+      "equipment": [
+        "rower"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        60,
+        1800
+      ],
+      "step": 60,
+      "next": null,
+      "prev": null,
+      "tempo": "легко, 18–22 гребки/хв",
+      "scene": "row_half",
+      "guide": {
+        "why": "Третій крок: ноги вмикаються першими, але лише наполовину.",
+        "setup": "Стопи в упорах, ремінь через найширшу частину стопи. Заслінка на кожусі — у середньому положенні, не на максимум. Хват зверху, кисті рівні.",
+        "move": "Коліна згинаються наполовину. Ноги → корпус → руки, назад у зворотному порядку.",
+        "finish": "Ритм 1 : 2 — швидко тягнеш, удвічі повільніше повертаєшся. Темп 20–24 гребки за хвилину.",
+        "check": [
+          "Спина рівна, плечі опущені",
+          "Рукоять іде по прямій, над колінами на поверненні",
+          "Можеш говорити реченнями"
+        ],
+        "mistakes": [
+          "Тягнути руками раніше, ніж випрямились ноги",
+          "Згинати коліна, поки рукоять ще перед ними",
+          "Сильно відхилятися назад або горбитися на захопленні"
+        ],
+        "easier": "Повільніше й легше."
+      },
+      "stress": [
+        "back"
+      ]
+    },
+    "y_puppy": {
+      "name": "Витягнуте цуценя",
+      "garmin_name": "Extended Puppy",
+      "garmin": {
+        "category": "POSE",
+        "exercise": "EXTENDED_PUPPY"
+      },
+      "catalog": "yoga",
+      "pattern": "mobility",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        30,
+        90
+      ],
+      "step": 15,
+      "next": null,
+      "prev": null,
+      "scene": "puppy",
+      "mat": true,
+      "guide": {
+        "why": "Розтягує плечі, найширші й грудний відділ — після підтягувань і тяг.",
+        "setup": "Упор на колінах, коліна під тазом.",
+        "move": "Веди долоні вперед по підлозі, таз лишається над колінами. Груди м’яко опускаються, лоб до підлоги.",
+        "finish": "Повільне дихання, лікті не торкаються підлоги.",
+        "check": [
+          "Таз над колінами",
+          "Поперек без болю"
+        ],
+        "mistakes": [
+          "Сідати на п’яти (це вже поза дитини)"
+        ],
+        "easier": "Менше просування рук уперед."
+      }
+    },
+    "hanging_leg_raise": {
+      "name": "Підйом прямих ніг у висі",
+      "garmin_name": "Hanging Leg Raise",
+      "garmin": {
+        "category": "LEG_RAISE",
+        "exercise": "HANGING_LEG_RAISE"
+      },
+      "catalog": "strength",
+      "pattern": "core_flex",
+      "equipment": [
+        "pullup_bar"
+      ],
+      "calisthenics": true,
+      "level": 3,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        5,
+        12
+      ],
+      "step": 1,
+      "next": null,
+      "prev": "hanging_knee_raise",
+      "scene": "hanging_leg_raise",
+      "guide": {
+        "why": "Наступний крок після підйому колін: довший важіль — прес працює значно сильніше, плюс хват і контроль таза.",
+        "setup": "Вис на турніку, плечі трохи опущені, ноги разом і прямі.",
+        "move": "Підніми прямі ноги до горизонталі, наприкінці трохи підкрути таз. Опускай 2–3 с.",
+        "finish": "Без розгойдування: кожне повторення з мертвої точки.",
+        "check": [
+          "Ноги прямі",
+          "Корпус не розгойдується"
+        ],
+        "mistakes": [
+          "Закидати ноги махом",
+          "Прогинати поперек унизу"
+        ],
+        "easier": "Підйом колін у висі або злегка зігнуті коліна."
+      },
+      "tempo": "1 с пауза вгорі, 2–3 с униз",
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": []
+      },
+      "stress": [
+        "shoulder",
+        "back"
+      ]
+    },
+    "cable_crunch": {
+      "name": "Скручування на колінах з канатом (верхній блок)",
+      "garmin_name": "Kneeling Cable Crunch",
+      "garmin": {
+        "category": "CRUNCH",
+        "exercise": "KNEELING_CABLE_CRUNCH"
+      },
+      "catalog": "strength",
+      "pattern": "core_flex",
+      "equipment": [
+        "upper_cable",
+        "cable_rope"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "machine",
+      "range": [
+        10,
+        15
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "scene": "cable_crunch",
+      "guide": {
+        "why": "Прес під вагою, яку можна поступово збільшувати: тут навантаження на прямий м'яз живота відчувається одразу. Сила згинання корпусу — для стрибків, бігу й ривків.",
+        "setup": "На колінах обличчям до верхнього блока, канат за кінці біля скронь. Таз над колінами.",
+        "move": "На видиху скрути хребет: ребра до таза, лікті до середини стегон. Пауза 1 с, угору повільно, 2 с.",
+        "finish": "Таз не відводь назад і не тягни руками — рухається лише грудна клітка.",
+        "check": [
+          "Таз нерухомо над колінами",
+          "Відчуття в пресі, а не в руках"
+        ],
+        "mistakes": [
+          "Сідати на п'яти й тягнути вагою тіла",
+          "Тягнути руками"
+        ],
+        "easier": "Менша вага або менша амплітуда."
+      },
+      "load_step": 5,
+      "tempo": "видих униз, 1 с пауза, 2 с угору",
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": []
+      },
+      "stress": [
+        "back"
+      ]
+    },
+    "nordic_curl": {
+      "name": "Нордичні опускання (задня поверхня стегна)",
+      "garmin_name": "Leg Curl",
+      "garmin": {
+        "category": "LEG_CURL",
+        "exercise": "LEG_CURL"
+      },
+      "catalog": "strength",
+      "pattern": "knee_flex",
+      "equipment": [
+        "upper_cable"
+      ],
+      "calisthenics": true,
+      "level": 3,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        3,
+        8
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "scene": "nordic_curl",
+      "guide": {
+        "why": "Єдина вправа програми, де задня поверхня стегна працює на згинання коліна, і до того ж уступально — так, як гальмує під час бігу, стрибків і падінь на сноуборді. Регулярні нордичні опускання помітно зменшують ризик травм задньої поверхні стегна.",
+        "setup": "На колінах на тренажері для тяги верхнього блока спиною до стійки: п’ятки під валиком, під коліна — складений рушник чи м’яка подушка.",
+        "move": "Тіло рівне від колін до голови, сідниці напружені. Повільно, за 3–5 с, нахиляйся вперед, гальмуючи. Коли вже не втримуєш — зловись руками, як у віджиманні, і відштовхнись назад.",
+        "finish": "Рахується лише повільна частина вниз. Не згинайся в тазі — тоді працюють сідниці, а не задня поверхня стегна.",
+        "check": [
+          "Тіло — пряма лінія від колін до голови",
+          "Опускання повільне, без ривка"
+        ],
+        "mistakes": [
+          "Згинатися в тазі",
+          "Падати в останній третині без контролю"
+        ],
+        "easier": "Менша амплітуда: опускайся лише доти, доки контролюєш, і повертайся."
+      },
+      "tempo": "3–5 с униз, руки ловлять, назад із поштовхом",
+      "muscles": {
+        "p": [
+          "hamstrings"
+        ],
+        "s": []
+      },
+      "stress": [
+        "knee"
+      ]
+    },
+    "long_jump": {
+      "name": "Стрибок у довжину з місця",
+      "garmin_name": "Plyo",
+      "garmin": {
+        "category": "PLYO",
+        "exercise": "PLYO"
+      },
+      "catalog": "strength",
+      "pattern": "plyo",
+      "equipment": [
+        "open_space"
+      ],
+      "calisthenics": true,
+      "level": 2,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        1,
+        5
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "scene": "long_jump",
+      "guide": {
+        "why": "Тест вибухової сили ніг — те, що потрібно для стрибків, ривків і різких поворотів на сноуборді.",
+        "setup": "Носки біля лінії (смужка скотчу чи шов плитки), ноги на ширині плечей.",
+        "move": "Замах руками назад, присід на чверть, вибуховий стрибок уперед, приземлення на обидві ноги.",
+        "finish": "Заміряй від лінії до задньої п’яти. Три спроби, рахується найкраща.",
+        "check": [
+          "Приземлення на обидві ноги без кроку",
+          "Міряєш до найближчої до лінії п’яти"
+        ],
+        "mistakes": [
+          "Ступити вперед після приземлення",
+          "Стрибати з розбігу"
+        ],
+        "easier": "Якщо коліна чи гомілкостопи нили — стрибай на 80 % зусилля або пропусти цей замір."
+      },
+      "muscles": {
+        "p": [],
+        "s": [
+          "quads",
+          "glutes",
+          "calves"
+        ]
+      },
+      "stress": [
+        "knee",
+        "ankle"
+      ]
+    },
+    "sit_reach": {
+      "name": "Нахил уперед сидячи (тест гнучкості)",
+      "garmin_name": "Hamstring Stretch",
+      "garmin": {
+        "category": "WARM_UP",
+        "exercise": "STRETCH_HAMSTRING"
+      },
+      "catalog": "strength",
+      "pattern": "stretch",
+      "equipment": [
+        "bench"
+      ],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        10,
+        30
+      ],
+      "step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "sit_reach",
+      "guide": {
+        "why": "Тест гнучкості задньої поверхні стегна й спини — від неї залежать присід, нахили й комфорт у стійці на сноуборді.",
+        "setup": "Сидячи на підлозі, ноги прямі разом, стопи впираються в лаву.",
+        "move": "Повільно тягнися руками вперед уздовж ніг, коліна прямі. Утримай 2 с.",
+        "finish": "Заміряй, на скільки сантиметрів кінчики пальців за носками (плюс) або не дотягуються (мінус). Дві спроби, рахується найкраща.",
+        "check": [
+          "Коліна прямі",
+          "Без ривка"
+        ],
+        "mistakes": [
+          "Пружинити",
+          "Згинати коліна"
+        ],
+        "easier": "Якщо тягне під коліном — злегка зігни коліна й позначай це в нотатці; порівнюй лише однакові заміри."
+      }
+    },
+    "kb_swing": {
+      "name": "Мах гирею двома руками",
+      "garmin_name": "Kettlebell Swing",
+      "garmin": {
+        "category": "HIP_RAISE",
+        "exercise": "KETTLEBELL_SWING"
+      },
+      "catalog": "strength",
+      "pattern": "hinge",
+      "equipment": [
+        "kettlebells"
+      ],
+      "calisthenics": false,
+      "level": 2,
+      "unit": "reps",
+      "sides": false,
+      "load": "kettlebell",
+      "range": [
+        10,
+        20
+      ],
+      "step": 2,
+      "load_step": 4,
+      "next": null,
+      "prev": null,
+      "scene": "kb_swing",
+      "tempo": "вибух тазом угору, гиря сама падає",
+      "guide": {
+        "why": "Вибухове розгинання таза — те саме зусилля, що в стрибку, спринті, «підкиданні» дошки та в сексі. Сідниці й задня поверхня стегна працюють швидко, а серце — як в інтервалі.",
+        "setup": "Стопи трохи ширше плечей, гиря на підлозі на 30 см попереду. Нахились від таза, візьми гирю за дужку обома руками, спина рівна.",
+        "move": "Закинь гирю назад між стегнами (передпліччя торкаються стегон), потім різко випрями таз і стисни сідниці — гиря злітає до рівня грудей. Руки лише ведуть її, не піднімають.",
+        "finish": "Угорі тіло — пряма лінія, прес і сідниці стиснуті. Гиря падає — таз назад якомога пізніше, наступний мах без паузи. Зупинка: гиря між ногами, потім на підлогу.",
+        "check": [
+          "Нахил від таза, а не присід",
+          "Гиря не вище плечей",
+          "Спина рівна внизу"
+        ],
+        "mistakes": [
+          "Тягнути гирю руками",
+          "Округляти поперек унизу",
+          "Відхилятися назад угорі"
+        ],
+        "easier": "Легша гиря або «закид і постановка»: один мах — і гирю на підлогу, далі знову з підлоги."
+      },
+      "muscles": {
+        "p": [
+          "glutes",
+          "hamstrings"
+        ],
+        "s": [
+          "lower_back",
+          "core"
+        ]
+      },
+      "stress": [
+        "back"
+      ]
+    },
+    "calf_machine": {
+      "name": "Підйом на носки стоячи в тренажері",
+      "garmin_name": "Standing Calf Raise",
+      "garmin": {
+        "category": "CALF_RAISE",
+        "exercise": "STANDING_CALF_RAISE"
+      },
+      "catalog": "strength",
+      "pattern": "calf",
+      "equipment": [
+        "calf_standing"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "device",
+      "range": [
+        8,
+        15
+      ],
+      "step": 1,
+      "load_step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "calf_machine",
+      "tempo": "1 с угору, пауза 1 с, 2 с униз",
+      "guide": {
+        "why": "Литки під вагою: сила відштовхування в бігу та стрибках і жорсткість гомілкостопа для кантування на сноуборді. Ахіллове сухожилля міцнішає від повільного опускання.",
+        "setup": "Плечі під валиками, передня частина стоп на сходинці, п’яти звисають. Коліна прямі, але не заблоковані.",
+        "move": "Опусти п’яти нижче сходинки до розтягу, потім піднімись на носки якомога вище — вага на великому пальці.",
+        "finish": "Пауза 1 с угорі, униз повільно, 2 с. Без пружинення внизу.",
+        "check": [
+          "Повна амплітуда: нижче сходинки — і на самі носки",
+          "Пауза вгорі"
+        ],
+        "mistakes": [
+          "Пружинити внизу",
+          "Згинати коліна, щоб допомогти"
+        ],
+        "easier": "Менша вага або без паузи вгорі."
+      },
+      "muscles": {
+        "p": [
+          "calves"
+        ],
+        "s": []
+      },
+      "stress": [
+        "ankle"
+      ]
+    },
+    "calf_seated": {
+      "name": "Підйом на носки сидячи в тренажері",
+      "garmin_name": "Seated Calf Raise",
+      "garmin": {
+        "category": "CALF_RAISE",
+        "exercise": "SEATED_CALF_RAISE"
+      },
+      "catalog": "strength",
+      "pattern": "calf",
+      "equipment": [
+        "calf_seated"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "device",
+      "range": [
+        10,
+        20
+      ],
+      "step": 2,
+      "load_step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "calf_seated",
+      "tempo": "1 с угору, пауза 1 с, 2 с униз",
+      "guide": {
+        "why": "Зігнуті коліна вимикають литковий м’яз і навантажують камбалоподібний — головний «двигун» гомілки в бігу на довгі дистанції й у статичній стійці на дошці.",
+        "setup": "Сідай, валик на стегнах біля колін, передня частина стоп на платформі. Зніми фіксатор.",
+        "move": "Опусти п’яти до розтягу, потім підніми їх якомога вище, тиснучи великими пальцями.",
+        "finish": "Пауза 1 с угорі, униз 2 с. Наприкінці підходу — фіксатор на місце.",
+        "check": [
+          "Повна амплітуда",
+          "Коліна дивляться вперед"
+        ],
+        "mistakes": [
+          "Пружинити без паузи",
+          "Підкидати вагу корпусом"
+        ],
+        "easier": "Менша вага."
+      },
+      "muscles": {
+        "p": [
+          "calves"
+        ],
+        "s": []
+      },
+      "stress": [
+        "ankle"
+      ]
+    },
+    "battle_rope": {
+      "name": "Хвилі канатом по черзі",
+      "garmin_name": "Alternating Wave",
+      "garmin": {
+        "category": "BATTLE_ROPE",
+        "exercise": "ALTERNATING_WAVE"
+      },
+      "catalog": "strength",
+      "pattern": "conditioning",
+      "equipment": [
+        "battle_rope"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        20,
+        45
+      ],
+      "step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "battle_rope",
+      "tempo": "швидко й ритмічно, дихай",
+      "guide": {
+        "why": "Інтервал без ударів по колінах: плечі, корпус і серце працюють на межі. Витривалість рук і корпусу для сноуборду, танців і будь-якої довгої роботи руками.",
+        "setup": "Кінці каната в руках, хват нейтральний. Відійди так, щоб канат трохи провисав. Напівприсід, груди вгору.",
+        "move": "Різко піднімай і опускай руки по черзі від плечей — хвилі мають доходити до кріплення.",
+        "finish": "Ритм рівний до кінця часу. Ноги й корпус нерухомі, працюють руки.",
+        "check": [
+          "Хвилі доходять до кріплення",
+          "Спина рівна, коліна м’які"
+        ],
+        "mistakes": [
+          "Згорбитися",
+          "Махати лише кистями"
+        ],
+        "easier": "Обидві руки разом і менші хвилі."
+      },
+      "muscles": {
+        "p": [
+          "shoulders"
+        ],
+        "s": [
+          "core",
+          "back"
+        ]
+      },
+      "stress": [
+        "shoulder"
+      ]
+    },
+    "sandbag_carry": {
+      "name": "Перенесення мішка з піском перед собою",
+      "garmin_name": "Sandbag Front Carry",
+      "garmin": {
+        "category": "SANDBAG",
+        "exercise": "FRONT_CARRY"
+      },
+      "catalog": "strength",
+      "pattern": "carry",
+      "equipment": [
+        "sandbag"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "seconds",
+      "sides": false,
+      "load": "sandbag",
+      "range": [
+        20,
+        60
+      ],
+      "step": 10,
+      "load_step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "sandbag_carry",
+      "tempo": "рівні кроки, корпус вертикально",
+      "guide": {
+        "why": "Незручна вага перед собою — як дитина, коробка чи дошка в руках. Прес, верх спини й руки тримають тіло рівно, поки ноги йдуть.",
+        "setup": "Підніми мішок із підлоги, присівши, й обійми його високо біля грудей.",
+        "move": "Іди рівними кроками вперед і назад (або марш на місці). Корпус вертикально, плечі не завалюються вперед.",
+        "finish": "Опусти мішок присіданням, а не нахилом.",
+        "check": [
+          "Корпус вертикально",
+          "Мішок не сповзає нижче грудей"
+        ],
+        "mistakes": [
+          "Відхилятися назад",
+          "Затримувати дихання"
+        ],
+        "easier": "Легший мішок або коротший час."
+      },
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": [
+          "back",
+          "biceps"
+        ]
+      },
+      "stress": [
+        "back"
+      ]
+    },
+    "med_ball_slam": {
+      "name": "Кидок медбола в підлогу",
+      "garmin_name": "Medicine Ball Slam",
+      "garmin": {
+        "category": "PLYO",
+        "exercise": "MEDICINE_BALL_SLAM"
+      },
+      "catalog": "strength",
+      "pattern": "conditioning",
+      "equipment": [
+        "med_ball"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "med_ball",
+      "range": [
+        8,
+        15
+      ],
+      "step": 1,
+      "load_step": 2,
+      "next": null,
+      "prev": null,
+      "scene": "med_ball_slam",
+      "tempo": "вибухово вниз, спокійно підняти",
+      "guide": {
+        "why": "Усе тіло різко скорочується разом: прес, широкі м’язи спини, плечі й стегна. Потужність і серце як в інтервалі, без ударів по колінах.",
+        "setup": "Стопи на ширині плечей, медбол у руках перед грудьми.",
+        "move": "Підніми м’яч над головою, вийди на носки, і різко кинь у підлогу перед стопами, згинаючись у тазі й колінах.",
+        "finish": "Підійми м’яч із присіду з рівною спиною — і знову вгору. Кожен кидок на повну силу.",
+        "check": [
+          "Кидок усім тілом, не лише руками",
+          "Спина рівна, коли піднімаєш"
+        ],
+        "mistakes": [
+          "Округлити спину внизу",
+          "Кидати м’яч під себе — він відскочить в обличчя"
+        ],
+        "easier": "Менше повторень або пауза 2–3 с між кидками."
+      },
+      "muscles": {
+        "p": [
+          "core",
+          "back"
+        ],
+        "s": [
+          "shoulders",
+          "glutes"
+        ]
+      },
+      "stress": [
+        "shoulder"
+      ]
+    },
+    "med_ball_side_throw": {
+      "name": "Боковий кидок медбола в стіну",
+      "garmin_name": "Medicine Ball Side Throw",
+      "garmin": {
+        "category": "PLYO",
+        "exercise": "MEDICINE_BALL_SIDE_THROW"
+      },
+      "catalog": "strength",
+      "pattern": "core_rotation",
+      "equipment": [
+        "med_ball"
+      ],
+      "calisthenics": false,
+      "level": 2,
+      "unit": "reps",
+      "sides": true,
+      "load": "med_ball",
+      "range": [
+        6,
+        12
+      ],
+      "step": 1,
+      "load_step": 2,
+      "next": null,
+      "prev": null,
+      "scene": "med_ball_side_throw",
+      "tempo": "вибухово, спокійно зловити",
+      "guide": {
+        "why": "Обертальна потужність від стоп через таз до рук — розворот дошки, відштовхування, танець, будь-який кидок. Корпус вчиться передавати силу, а не гасити її.",
+        "setup": "Стань боком до стіни на 1–1,5 м, стопи ширше плечей, медбол біля дальнього стегна.",
+        "move": "Розвернись від задньої стопи й таза — і кинь м’яч у стіну на рівні грудей, руки лише завершують рух.",
+        "finish": "Злови відскок, поверни до стегна, — наступний кидок. Усі повторення на один бік, потім на інший.",
+        "check": [
+          "Рух починається з ніг і таза",
+          "Задня стопа розвертається на носку"
+        ],
+        "mistakes": [
+          "Кидати лише руками",
+          "Округлювати поперек"
+        ],
+        "easier": "Ближче до стіни й менша сила кидка."
+      },
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": [
+          "shoulders",
+          "glutes"
+        ]
+      },
+      "stress": [
+        "back"
+      ]
+    },
+    "pushup_close": {
+      "name": "Віджимання вузьким хватом",
+      "garmin_name": "Close Hands Push-up",
+      "garmin": {
+        "category": "PUSH_UP",
+        "exercise": "CLOSE_HANDS_PUSH_UP"
+      },
+      "catalog": "strength",
+      "pattern": "push_h",
+      "equipment": [
+        "open_space"
+      ],
+      "calisthenics": true,
+      "level": 2,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        6,
+        15
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "scene": "pushup",
+      "tempo": "2 с униз, вибух угору",
+      "guide": {
+        "why": "Трицепс і груди — те саме, що на брусах, але з підлоги: заміна, коли брусів немає, і шлях до віджимань на брусах.",
+        "setup": "Долоні під грудьми на ширині плечей або трохи вужче, тіло пряме від п’ят до голови.",
+        "move": "Опускайся за 2 с, лікті йдуть назад уздовж тіла, а не в сторони.",
+        "finish": "Груди майже торкаються кистей — і вибух угору до прямих рук.",
+        "check": [
+          "Лікті вздовж тіла",
+          "Таз не провисає"
+        ],
+        "mistakes": [
+          "Лікті в сторони",
+          "Неповна амплітуда"
+        ],
+        "easier": "Руки на лаві."
+      },
+      "muscles": {
+        "p": [
+          "triceps",
+          "chest"
+        ],
+        "s": [
+          "shoulders",
+          "core"
+        ]
+      },
+      "stress": [
+        "wrist",
+        "shoulder"
+      ]
+    },
+    "latpulldown_close": {
+      "name": "Тяга верхнього блока вузьким хватом",
+      "garmin_name": "Close-Grip Lat Pulldown",
+      "garmin": {
+        "category": "PULL_UP",
+        "exercise": "CLOSE_GRIP_LAT_PULLDOWN"
+      },
+      "catalog": "strength",
+      "pattern": "pull_v",
+      "equipment": [
+        "upper_cable"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "machine",
+      "range": [
+        8,
+        12
+      ],
+      "step": 1,
+      "load_step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "latpulldown",
+      "tempo": "1 с униз, 3 с угору",
+      "guide": {
+        "why": "Вертикальна тяга, як у підтягуваннях, з вузьким нейтральним хватом — найближча заміна підтягуванням, коли турніка немає.",
+        "setup": "Сідай, стегна під валиком, V-подібна рукоять або вузький хват долонями одна до одної.",
+        "move": "Тягни рукоять до верху грудей, лікті вниз і трохи назад, лопатки вниз.",
+        "finish": "Повільно вгору за 3 с до повністю прямих рук — розтяг широких м’язів.",
+        "check": [
+          "Лопатки вниз перед тягою",
+          "Корпус майже вертикально"
+        ],
+        "mistakes": [
+          "Розгойдуватись корпусом",
+          "Тягнути за голову"
+        ],
+        "easier": "Менша вага."
+      },
+      "muscles": {
+        "p": [
+          "back"
+        ],
+        "s": [
+          "biceps"
+        ]
+      },
+      "stress": [
+        "shoulder"
+      ]
+    },
+    "reverse_crunch_bench": {
+      "name": "Зворотні скручування на лаві",
+      "garmin_name": "Reverse Crunch on a Bench",
+      "garmin": {
+        "category": "CRUNCH",
+        "exercise": "REVERSE_CRUNCH_ON_A_BENCH"
+      },
+      "catalog": "strength",
+      "pattern": "core_flex",
+      "equipment": [
+        "bench"
+      ],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        8,
+        20
+      ],
+      "step": 2,
+      "next": null,
+      "prev": null,
+      "scene": "reverse_crunch_bench",
+      "tempo": "1 с угору, 2 с униз",
+      "guide": {
+        "why": "Нижня частина преса підкручує таз — те саме, що в підйомі колін у висі, але лежачи: заміна, коли турніка немає.",
+        "setup": "Ляж на лаву, тримайся за неї руками за головою. Коліна над тазом, гомілки паралельно підлозі.",
+        "move": "Видих — підтягни коліна до грудей так, щоб таз відірвався від лави.",
+        "finish": "Повільно поверни таз і ноги назад за 2 с, поперек не відривається.",
+        "check": [
+          "Таз відривається від лави",
+          "Повільне повернення"
+        ],
+        "mistakes": [
+          "Махати ногами",
+          "Відривати голову й плечі"
+        ],
+        "easier": "Менша амплітуда, ноги ближче до тіла."
+      },
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": []
+      },
+      "stress": []
+    },
+    "db_curl": {
+      "name": "Згинання рук з гантелями стоячи",
+      "garmin_name": "Dumbbell Biceps Curl",
+      "garmin": {
+        "category": "CURL",
+        "exercise": "DUMBBELL_BICEPS_CURL"
+      },
+      "catalog": "strength",
+      "pattern": "arm_flex",
+      "equipment": [
+        "dumbbells"
+      ],
+      "calisthenics": false,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "each_dumbbell",
+      "range": [
+        8,
+        15
+      ],
+      "step": 1,
+      "load_step": 2.5,
+      "next": null,
+      "prev": null,
+      "scene": "db_curl",
+      "tempo": "1 с угору, 3 с униз",
+      "guide": {
+        "why": "Біцепс — тяги, перенесення, лазіння. Заміна згинанню на лаві Скотта, коли вона зайнята.",
+        "setup": "Стоячи, гантелі в опущених руках, долоні вперед, лікті біля боків.",
+        "move": "Зігни руки до плечей, лікті не рухаються вперед.",
+        "finish": "Опускай повільно за 3 с до прямих рук.",
+        "check": [
+          "Лікті нерухомі",
+          "Без розгойдування корпусом"
+        ],
+        "mistakes": [
+          "Закидати гантелі ривком",
+          "Відводити лікті вперед"
+        ],
+        "easier": "Легші гантелі або по черзі."
+      },
+      "muscles": {
+        "p": [
+          "biceps"
+        ],
+        "s": []
+      },
+      "stress": [
+        "wrist"
+      ]
+    },
+    "back_rock": {
+      "name": "Перекат назад у групуванні",
+      "garmin_name": "Hollow Rock",
+      "garmin": {
+        "category": "CRUNCH",
+        "exercise": "HOLLOW_ROCK"
+      },
+      "catalog": "strength",
+      "pattern": "acro",
+      "equipment": [
+        "mats"
+      ],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        4,
+        10
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "scene": "back_rock",
+      "guide": {
+        "why": "Безпечне падіння назад — на сноуборді це падіння на п’ятковий кант. Кругла спина й підборіддя до грудей бережуть голову й поперек; руки позаду не підставляємо.",
+        "setup": "Присід на краю мата, руки вперед, підборіддя до грудей.",
+        "move": "Сідай якнайближче до п’ят і котися на круглу спину до лопаток, коліна до грудей. Перекатом уперед повертайся в присід.",
+        "finish": "Голова не торкається мата, руки не впираються позаду.",
+        "check": [
+          "Підборіддя притиснуте",
+          "Спина кругла, як колиска"
+        ],
+        "mistakes": [
+          "Ловити себе прямими руками позаду",
+          "Відкидати голову назад"
+        ],
+        "easier": "Почни сидячи: тільки перекат на лопатки й назад."
+      },
+      "tempo": "плавно, без ривка; видих на перекаті",
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": []
+      },
+      "stress": [
+        "back"
+      ]
+    },
+    "fall_forward": {
+      "name": "Падіння вперед на передпліччя",
+      "garmin_name": "Kneeling Push-up",
+      "garmin": {
+        "category": "PUSH_UP",
+        "exercise": "KNEELING_PUSH_UP"
+      },
+      "catalog": "strength",
+      "pattern": "acro",
+      "equipment": [
+        "mats"
+      ],
+      "calisthenics": true,
+      "level": 1,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        3,
+        8
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "scene": "fall_forward",
+      "guide": {
+        "why": "Падіння на носковий кант. Найчастіша травма сноубордистів — зап’ястя, коли ловлять себе прямими руками. Вчимося приземлятися на передпліччя й долоні одночасно, лікті зігнуті.",
+        "setup": "На колінах на маті. Руки зігнуті перед грудьми, долоні вперед.",
+        "move": "Падай уперед рівним тілом від колін. Передпліччя й долоні торкаються мата разом, голова вбік. Відштовхнись і повернись на коліна.",
+        "finish": "Удар приймають передпліччя, а не зап’ястя; прес тугий, поперек не провисає.",
+        "check": [
+          "Лікті зігнуті",
+          "Голова повернута вбік"
+        ],
+        "mistakes": [
+          "Ловити себе прямими руками",
+          "Падати першими колінами чи обличчям"
+        ],
+        "easier": "Падай із колін на складений удвічі мат — коротша траєкторія."
+      },
+      "tempo": "падіння рівним тілом, м’яке приземлення",
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": [
+          "chest",
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "stress": [
+        "wrist"
+      ]
+    },
+    "shoulder_roll": {
+      "name": "Перекат через плече",
+      "garmin_name": "Lateral Roll",
+      "garmin": {
+        "category": "PLANK",
+        "exercise": "LATERAL_ROLL"
+      },
+      "catalog": "strength",
+      "pattern": "acro",
+      "equipment": [
+        "mats"
+      ],
+      "calisthenics": true,
+      "level": 2,
+      "unit": "reps",
+      "sides": true,
+      "load": "bodyweight",
+      "range": [
+        2,
+        6
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "scene": "shoulder_roll",
+      "guide": {
+        "why": "Безпечне падіння вперед і вбік: котишся по діагоналі спини, а не через голову й не на руки. Знадобиться на схилі, на льоду, на велосипеді.",
+        "setup": "На одному коліні, права нога попереду. Права рука «колесом» перед собою, ліва долоня на маті.",
+        "move": "Подивись під ліву пахву, поклади праве плече й зовнішній бік руки на мат і котися по діагоналі спини — від правого плеча до лівого стегна. Вийди на коліно або в присід.",
+        "finish": "Голова й шия не торкаються мата; котишся м’яко, без удару.",
+        "check": [
+          "Рука кругла, як колесо",
+          "Погляд під протилежну пахву"
+        ],
+        "mistakes": [
+          "Котитися через голову",
+          "Упиратися прямою рукою в мат"
+        ],
+        "easier": "Спершу з колін і в один бік; другий бік — коли перший уже м’який."
+      },
+      "tempo": "повільно, по діагоналі спини",
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": [
+          "shoulders"
+        ]
+      },
+      "stress": [
+        "shoulder"
+      ]
+    },
+    "wall_walk": {
+      "name": "Підйом ногами по стіні",
+      "garmin_name": "Wall Walk",
+      "garmin": {
+        "category": "LATERAL_RAISE",
+        "exercise": "WALL_WALK"
+      },
+      "catalog": "strength",
+      "pattern": "push_v",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 3,
+      "unit": "reps",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        1,
+        5
+      ],
+      "step": 1,
+      "next": null,
+      "prev": null,
+      "scene": "wall_walk",
+      "mat": true,
+      "guide": {
+        "why": "Плечі тримають усе тіло вниз головою — крок до стійки на руках біля стіни. Сила плечей і корпусу для акробатики й танців.",
+        "setup": "Упор лежачи, стопи біля стіни, п’ятами до неї. Під руки — мат.",
+        "move": "Переступай стопами по стіні вгору, а руками — ближче до стіни, поки тіло не стане майже вертикальним. Пауза 2 с і так само вниз.",
+        "finish": "Руки прямі, прес і сідниці напружені, поперек не прогинається. Перші тижні — не ближче долоні від стіни.",
+        "check": [
+          "Плечі над кистями",
+          "Тіло — пряма лінія"
+        ],
+        "mistakes": [
+          "Прогин у попереку",
+          "Поспіх угорі"
+        ],
+        "easier": "Стопами лише до половини стіни — тіло під 45°."
+      },
+      "tempo": "кроки по 5–10 см, пауза 2 с угорі",
+      "muscles": {
+        "p": [
+          "shoulders"
+        ],
+        "s": [
+          "core",
+          "triceps"
+        ]
+      },
+      "stress": [
+        "wrist",
+        "shoulder"
+      ]
+    },
+    "tuck_sit": {
+      "name": "Упор кутом у групуванні",
+      "garmin_name": "L-Sit",
+      "garmin": {
+        "category": "CORE",
+        "exercise": "L_SIT"
+      },
+      "catalog": "strength",
+      "pattern": "core_flex",
+      "equipment": [],
+      "calisthenics": true,
+      "level": 3,
+      "unit": "seconds",
+      "sides": false,
+      "load": "bodyweight",
+      "range": [
+        5,
+        30
+      ],
+      "step": 5,
+      "next": null,
+      "prev": null,
+      "scene": "tuck_sit",
+      "mat": true,
+      "guide": {
+        "why": "Плечі тиснуть униз, прес тримає ноги — основа балансу на руках в акробатиці й сила для брусів.",
+        "setup": "Сидячи, долоні на підлозі біля стегон (або на двох гантелях — так вище й легше).",
+        "move": "Тисни долонями в підлогу й опусти плечі — таз відривається. Підтягни коліна до грудей і тримай.",
+        "finish": "Руки прямі, плечі далеко від вух, дихання рівне.",
+        "check": [
+          "Плечі вниз",
+          "Коліна до грудей"
+        ],
+        "mistakes": [
+          "Плечі до вух",
+          "Затримка дихання"
+        ],
+        "easier": "Відривай лише таз, стопи лишаються на підлозі."
+      },
+      "tempo": "тримай рівно, дихай",
+      "muscles": {
+        "p": [
+          "core"
+        ],
+        "s": [
+          "triceps",
+          "shoulders"
+        ]
+      },
+      "stress": [
+        "wrist"
+      ]
+    }
+  },
+  "native": {
+    "GG93b0e": {
+      "name": "Швидке розкриття рухливості (Garmin)",
+      "sport": "mobility",
+      "minutes": 7.5,
+      "url": "https://connect.garmin.com/app/provider-workout/GG93b0e?browse=1",
+      "equipment": [],
+      "steps": [
+        "Hip Circles 2×30 с",
+        "Ankle Stretch 2×30 с",
+        "Roll Down 2×30 с",
+        "Active Frog 2×45 с",
+        "Reverse T Hip Opener 2×45 с",
+        "Eight Point Shoulder Opener 2×45 с"
+      ],
+      "garmin_title": "Вправи для швидкого розкриття рухливості тіла",
+      "unsupported": [
+        "fenix 7"
+      ],
+      "note": "Тип «Рухливість» — Fenix 7 не підтримує (не надсилається на годинник)."
+    },
+    "GG67ef4": {
+      "name": "Рухливість нижньої частини тіла (Garmin)",
+      "sport": "mobility",
+      "minutes": 9,
+      "url": "https://connect.garmin.com/app/provider-workout/GG67ef4?browse=1",
+      "equipment": [],
+      "steps": [
+        "Standing Wide-leg Forward Bend with Twist 2×45 с",
+        "Low Lunge with Isometric Adduction 2×45 с",
+        "Downward Dog to Cobra 2×45 с",
+        "Extended Side Angle 2×45 с",
+        "90-90 Hip Switch 2×45 с",
+        "Squat Open-arm Twist 2×45 с"
+      ],
+      "garmin_title": "План для тренування рухливості нижньої частини тіла",
+      "unsupported": [
+        "fenix 7"
+      ],
+      "note": "Тип «Рухливість» — Fenix 7 не підтримує (не надсилається на годинник)."
+    },
+    "BBtOgBe": {
+      "name": "Master Core Control (Garmin Pilates)",
+      "sport": "pilates",
+      "minutes": 10,
+      "url": "https://connect.garmin.com/app/provider-workout/BBtOgBe?browse=1",
+      "equipment": [],
+      "steps": [
+        "Roll Down 30 с",
+        "Arm Circles 30 с",
+        "Roll Up 60 с",
+        "The Hundred 60 с",
+        "Single Leg Stretch 45 с",
+        "Double Leg Stretch 45 с",
+        "Criss Cross 45 с",
+        "Cobra 30 с",
+        "Swan 30 с",
+        "Swimming 45 с",
+        "Child's 20 с",
+        "Plank with Arm Variations 30 с",
+        "Plank with Leg Lift 30 с",
+        "Child's 20 с",
+        "Bridge 45 с",
+        "Piriformis Stretch 60 с"
+      ],
+      "garmin_title": "Master Core Control"
+    }
+  },
+  "muscles": {
+    "chest": "Груди",
+    "back": "Спина",
+    "shoulders": "Плечі",
+    "biceps": "Біцепс",
+    "triceps": "Трицепс",
+    "core": "Прес і корпус",
+    "lower_back": "Поперек (розгиначі спини)",
+    "glutes": "Сідниці",
+    "quads": "Передня поверхня стегна",
+    "hamstrings": "Задня поверхня стегна",
+    "calves": "Литки"
+  },
+  "injury_areas": {
+    "knee": "Коліна",
+    "ankle": "Гомілкостоп",
+    "back": "Поперек",
+    "shoulder": "Плечі",
+    "wrist": "Зап'ястя"
+  },
+  "racks": {
+    "kettlebell": {
+      "weights": [
+        16,
+        20
+      ],
+      "next": "наступна гиря",
+      "lighter": "легша гиря",
+      "note": "Третя гиря (можливо 30 кг) — уточнити вагу."
+    },
+    "sandbag": {
+      "weights": [
+        10,
+        15
+      ],
+      "next": "важчий мішок",
+      "lighter": "легший мішок"
+    },
+    "med_ball": {
+      "weights": [
+        6
+      ],
+      "next": "важчий м’яч",
+      "lighter": "легший м’яч"
+    }
+  }
+}

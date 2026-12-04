@@ -1,0 +1,134 @@
+{
+  "format": "mygarmin-goals-v1",
+  "note": "Що план тижня дає кожній меті. Бал = робочі підходи основної частини × вага руху для мети + 10 хв кардіо чи гнучкості × вага. Рівень = бал ÷ «добре за тиждень». Ваги — орієнтир тренера, а не вимір; їх видно тут і в застосунку.",
+  "goals": [
+    {
+      "id": "run",
+      "name": "Біг",
+      "good": 30,
+      "patterns": {
+        "lunge": 1,
+        "calf": 1,
+        "plyo": 0.8,
+        "hinge": 0.6,
+        "knee_flex": 0.6,
+        "balance": 0.6,
+        "agility": 0.5,
+        "squat": 0.5,
+        "core_anti_rot": 0.4,
+        "core_lat": 0.4
+      },
+      "minutes": {
+        "running": 1.5,
+        "cardio": 0.7,
+        "rowing": 0.5,
+        "yoga": 0.2
+      }
+    },
+    {
+      "id": "bike",
+      "name": "Велосипед",
+      "good": 30,
+      "patterns": {
+        "squat": 1,
+        "lunge": 0.8,
+        "hinge": 0.6,
+        "core_anti_ext": 0.5,
+        "pull_h": 0.3,
+        "calf": 0.3
+      },
+      "minutes": {
+        "cardio": 1,
+        "rowing": 0.6,
+        "running": 0.5,
+        "yoga": 0.2
+      }
+    },
+    {
+      "id": "snow",
+      "name": "Сноуборд",
+      "good": 30,
+      "patterns": {
+        "lunge_lateral": 1,
+        "balance": 1,
+        "core_rotation": 1,
+        "squat": 0.8,
+        "lunge": 0.8,
+        "plyo": 0.8,
+        "agility": 0.8,
+        "core_anti_rot": 0.8,
+        "core_lat": 0.8,
+        "calf": 0.6,
+        "knee_flex": 0.5,
+        "acro": 0.6
+      },
+      "minutes": {
+        "cardio": 0.8,
+        "rowing": 0.6,
+        "yoga": 0.4,
+        "pilates": 0.4
+      }
+    },
+    {
+      "id": "dance",
+      "name": "Танці",
+      "good": 24,
+      "patterns": {
+        "coordination": 1,
+        "agility": 1,
+        "balance": 1,
+        "plyo": 0.6,
+        "core_rotation": 0.6,
+        "lunge_lateral": 0.6,
+        "calf": 0.5,
+        "acro": 0.8
+      },
+      "minutes": {
+        "yoga": 1,
+        "pilates": 0.8,
+        "cardio": 0.4
+      }
+    },
+    {
+      "id": "sex",
+      "name": "Секс",
+      "good": 24,
+      "patterns": {
+        "hinge": 1,
+        "core_anti_ext": 0.6,
+        "core_flex": 0.4,
+        "push_h": 0.4,
+        "squat": 0.4,
+        "conditioning": 0.4
+      },
+      "minutes": {
+        "yoga": 0.8,
+        "pilates": 0.8,
+        "cardio": 0.4,
+        "running": 0.4
+      }
+    },
+    {
+      "id": "life",
+      "name": "Побут",
+      "good": 30,
+      "patterns": {
+        "carry": 1,
+        "hinge": 0.8,
+        "squat": 0.8,
+        "pull_h": 0.8,
+        "shoulder_health": 0.8,
+        "core_lat": 0.6,
+        "pull_v": 0.4,
+        "push_v": 0.4,
+        "push_h": 0.4,
+        "acro": 0.6
+      },
+      "minutes": {
+        "yoga": 0.5,
+        "pilates": 0.5,
+        "cardio": 0.3
+      }
+    }
+  ]
+}
