@@ -1,0 +1,2121 @@
+{
+  "format": "mygarmin-block-v1",
+  "id": "block3",
+  "title": "Блок 3 · верх тіла, підтягування й вибухова сила",
+  "weeks": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "continues": [
+    "block2b",
+    "bridge3"
+  ],
+  "schedule_note": "Пн–Пт: ранок і вечір — довгі заняття, обід — до 30 хв. Субота — лише після обіду. Неділя — весь день. Турнік і бруси — в іншому місці: лише в обід, окремим заняттям (пн, ср, пт).",
+  "rationale": [
+    {
+      "what": "Турнік і бруси — окреме обіднє заняття",
+      "why": "Вони в іншому місці й доступні лише в обід, тому там лише вони: пн — підтягування й вис, ср — бруси й вис, пт — підтягування й бруси. Кожен рух двічі на тиждень із 48 годинами між ними; вечірні заняття в залі їх не містять."
+    },
+    {
+      "what": "Наголос на верх тіла",
+      "why": "Підтягування й бруси — головні вправи блоку: щойно верхня межа повторень дається посильно, повільне опускання змінюється повним рухом. Увечері — жим штанги лежачи (A), вузькі віджимання (B) і тяга верхнього блока, тож спина, груди й руки отримують і вагу, і власну вагу."
+    },
+    {
+      "what": "Вибухова сила",
+      "why": "У C перед стрибком на куб — мах гирею: таз «вистрілює» так само, як у стрибку, у бігу й на дошці. Човниковий біг і атлетичне коло лишаються."
+    },
+    {
+      "what": "Корпус без вису ввечері",
+      "why": "Підйом колін у висі перейшов на обід; у B його місце займає жим Паллофа — корпус тримає, поки блок тягне вбік."
+    },
+    {
+      "what": "Хвиля й відновлення",
+      "why": "Тиждень 9 — вхід, 10–11 — по колу більше на обідніх заняттях, 12 — розвантаження. Дози продовжують блок 2: прогрес не скидається. Час не обмежує — обмежує відновлення: важкий день чергується з легким, як і раніше."
+    }
+  ],
+  "days": [
+    {
+      "dow": 1,
+      "slot": "AM",
+      "key": "MM1",
+      "type": "strength",
+      "sport": "strength",
+      "optional": true,
+      "title": "Ранок · швидке розкриття рухливості",
+      "fold": "Пропустив? Додай до вечірньої розминки 2×30 с кіл стопою й 2×30 с розтяжки згиначів стегна.",
+      "blocks": [
+        {
+          "kind": "main",
+          "title": "Від стоп до плечей",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "ex": "ankle_circles",
+              "seconds": 40
+            },
+            {
+              "pool": "spine",
+              "seconds": 45
+            },
+            {
+              "pool": "hips",
+              "seconds": 40
+            },
+            {
+              "ex": "s_hip_flexor",
+              "seconds": 45
+            },
+            {
+              "pool": "shoulders",
+              "seconds": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dow": 1,
+      "slot": "MID",
+      "key": "TB1",
+      "type": "strength",
+      "sport": "strength",
+      "place": "bars",
+      "title": "Обід · турнік: підтягування й вис",
+      "blocks": [
+        {
+          "kind": "warmup",
+          "title": "Розминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "ex": "high_knees",
+              "seconds": 60
+            },
+            {
+              "ex": "shoulder_circles",
+              "seconds": 30
+            },
+            {
+              "ex": "arm_circles",
+              "seconds": 30
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "title": "Підтягування + вис",
+          "format": "circuit",
+          "rounds": [
+            3,
+            4,
+            4,
+            2
+          ],
+          "transition": 30,
+          "rest": 90,
+          "items": [
+            {
+              "ex": "pullup_neg",
+              "reps": 3
+            },
+            {
+              "ex": "hanging_knee_raise",
+              "reps": 8
+            }
+          ],
+          "active": true
+        },
+        {
+          "kind": "cooldown",
+          "title": "Заминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "ex": "s_chest",
+              "seconds": 30,
+              "note": "Біля стійки турніка: долоня на стійці, корпус від неї."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dow": 1,
+      "slot": "PM",
+      "key": "A",
+      "type": "strength",
+      "sport": "strength",
+      "title": "Сила A · присід, жим лежачи, тяга",
+      "blocks": [
+        {
+          "kind": "warmup",
+          "title": "Розминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "pool": "pulse",
+              "seconds": 60
+            },
+            {
+              "pool": "spine",
+              "seconds": 40
+            },
+            {
+              "pool": "shoulders",
+              "seconds": 30
+            },
+            {
+              "pool": "hips",
+              "seconds": 30
+            },
+            {
+              "ex": "squat_bw",
+              "reps": 10
+            },
+            {
+              "ex": "pushup_incline",
+              "reps": 8
+            },
+            {
+              "ex": "latpulldown",
+              "reps": 10,
+              "kg": 20,
+              "note": "Розминковий підхід: легко."
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "title": "Акробатика на матах · падіння",
+          "format": "circuit",
+          "rounds": 2,
+          "transition": 15,
+          "rest": 40,
+          "items": [
+            {
+              "ex": "back_rock",
+              "reps": 5
+            },
+            {
+              "ex": "fall_forward",
+              "reps": 4
+            }
+          ],
+          "active": true
+        },
+        {
+          "kind": "main",
+          "title": "Жим лежачи + корпус",
+          "format": "circuit",
+          "rounds": [
+            3,
+            3,
+            3,
+            2
+          ],
+          "transition": 20,
+          "rest": 75,
+          "items": [
+            {
+              "ex": "bench_bb",
+              "reps": 8,
+              "kg": 20,
+              "note": "Почни з порожнього грифа (20 кг): якщо 8 повторень легко, додай по 2,5 кг з кожного боку й запиши фактичну вагу."
+            },
+            {
+              "ex": "woodchop",
+              "reps": 10,
+              "kg": 15,
+              "min": true
+            }
+          ],
+          "active": true
+        },
+        {
+          "kind": "main",
+          "title": "Коло 1 · присід / жим / вертикальна тяга",
+          "format": "circuit",
+          "rounds": [
+            2,
+            3,
+            3,
+            2
+          ],
+          "transition": 10,
+          "rest": 60,
+          "items": [
+            {
+              "ex": "goblet",
+              "reps": 10,
+              "kg": 15
+            },
+            {
+              "ex": "pushup",
+              "reps": 8
+            },
+            {
+              "ex": "latpulldown",
+              "reps": 10,
+              "kg": 30
+            }
+          ],
+          "active": true
+        },
+        {
+          "kind": "main",
+          "title": "Коло 2 · задня поверхня, плечі, бік",
+          "format": "circuit",
+          "rounds": [
+            2,
+            3,
+            3,
+            2
+          ],
+          "transition": 10,
+          "rest": 45,
+          "items": [
+            {
+              "ex": "rdl",
+              "reps": 10,
+              "kg": 15
+            },
+            {
+              "ex": "face_pull",
+              "reps": 12,
+              "kg": 10,
+              "alt": {
+                "ex": "db_face_pull",
+                "kg": 2
+              }
+            },
+            {
+              "ex": "suitcase_march",
+              "seconds": 40,
+              "kg": 17.5,
+              "min": true
+            }
+          ],
+          "active": true
+        },
+        {
+          "kind": "cooldown",
+          "title": "Заминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "ex": "s_hip_flexor",
+              "seconds": 30
+            },
+            {
+              "ex": "s_hamstring_stand",
+              "seconds": 30
+            },
+            {
+              "ex": "s_lat",
+              "seconds": 40
+            },
+            {
+              "ex": "s_chest",
+              "seconds": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dow": 2,
+      "slot": "AM",
+      "key": "R",
+      "type": "cardio",
+      "sport": "running",
+      "activity": "treadmill",
+      "title": "Доріжка · біг із ходьбою",
+      "requires": [
+        "treadmill"
+      ],
+      "phases": [
+        {
+          "phase": "warmup",
+          "minutes": 5,
+          "ex": "tm_walk",
+          "text": "Ходьба: швидкість — кнопка 6 (6 км/год), нахил 1 % перемикачем. Останні 30 с — трохи швидше."
+        },
+        {
+          "phase": "intervals",
+          "repeat": [
+            8,
+            10,
+            12,
+            6
+          ],
+          "on": 1,
+          "off": 1,
+          "on_ex": "tm_run",
+          "off_ex": "tm_walk",
+          "text": "1 хв легкого бігу (кнопка 9 і перемикачем до розмовного темпу) / 1 хв ходьби (кнопка 6).",
+          "on_text": "Легкий біг: кнопка 9, потім перемикачем до розмовного темпу (≈7–9 км/год). Короткі кроки, стопа під тазом",
+          "off_text": "Ходьба: кнопка 6, дихання заспокоюється",
+          "title": "Біг / ходьба"
+        },
+        {
+          "phase": "cooldown",
+          "minutes": 5,
+          "ex": "tm_walk",
+          "text": "Спокійна ходьба: кнопка 3, далі повільніше перемикачем."
+        }
+      ],
+      "alt": [
+        {
+          "key": "E1",
+          "sport": "rowing",
+          "activity": "rower",
+          "title": "Веслування · аеробна база",
+          "requires": [
+            "rower"
+          ],
+          "phases": [
+            {
+              "phase": "warmup",
+              "minutes": 4,
+              "ex": "row_erg",
+              "text": "Легко, 18–20 гребків за хвилину, заслінка — середня."
+            },
+            {
+              "phase": "steady",
+              "minutes": [
+                22,
+                27,
+                32,
+                17
+              ],
+              "progress": true,
+              "ex": "row_erg",
+              "text": "Розмовний темп: 20–24 гребки за хвилину, ритм 1 : 2 (швидко тягнеш, повільно повертаєшся)."
+            },
+            {
+              "phase": "cooldown",
+              "minutes": 4,
+              "ex": "row_erg",
+              "text": "Дуже легко, 18–20 гребків за хвилину."
+            }
+          ]
+        },
+        {
+          "key": "E2",
+          "sport": "cardio",
+          "activity": "treadmill_walk",
+          "title": "Доріжка · швидка ходьба",
+          "requires": [
+            "treadmill"
+          ],
+          "phases": [
+            {
+              "phase": "warmup",
+              "minutes": 4,
+              "text": "Ходьба: швидкість — кнопка 3 і перемикачем до 4,5–5 км/год, нахил 0–1 %."
+            },
+            {
+              "phase": "steady",
+              "minutes": [
+                22,
+                27,
+                32,
+                17
+              ],
+              "progress": true,
+              "text": "Швидкість — кнопка 6 (6 км/год), нахил — кнопка 3. Короткий крок, поручні не тримай. Коліно відгукується — нахил 0–1 % і повільніше; болить сильніше за 3 з 10 — зупинись."
+            },
+            {
+              "phase": "cooldown",
+              "minutes": 4,
+              "text": "Повільна ходьба: кнопка 3, нахил 0 %."
+            }
+          ]
+        },
+        {
+          "key": "RO",
+          "sport": "walking",
+          "activity": "outdoor",
+          "title": "Швидка ходьба надворі",
+          "requires": [],
+          "phases": [
+            {
+              "phase": "steady",
+              "minutes": [
+                22,
+                27,
+                32,
+                17
+              ],
+              "progress": true,
+              "text": "Швидка ходьба в розмовному темпі по рівному: дихання прискорене, але можеш говорити. Без спусків з гірок, поки болить коліно чи гомілкостоп."
+            }
+          ],
+          "description": "Надворі: профіль «Ходьба» на Fenix 7 → меню → «Тренування». Рівний швидкий крок."
+        }
+      ]
+    },
+    {
+      "dow": 2,
+      "slot": "MID",
+      "key": "L2",
+      "type": "strength",
+      "sport": "strength",
+      "optional": true,
+      "title": "Обід · корпус на килимку",
+      "blocks": [
+        {
+          "kind": "main",
+          "title": "Корпус і таз",
+          "format": "sequence",
+          "rounds": 2,
+          "items": [
+            {
+              "pool": "mat_spine",
+              "seconds": 30
+            },
+            {
+              "ex": "deadbug",
+              "reps": 6
+            },
+            {
+              "ex": "bird_dog",
+              "reps": 6
+            },
+            {
+              "ex": "sl_hip_raise",
+              "reps": 8
+            },
+            {
+              "ex": "side_plank",
+              "seconds": 20
+            },
+            {
+              "ex": "s_childs",
+              "seconds": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dow": 2,
+      "slot": "PM",
+      "key": "F1",
+      "type": "flex",
+      "sport": "yoga",
+      "optional": true,
+      "title": "Рухливість · стегна й плечі",
+      "blocks": [
+        {
+          "kind": "warmup",
+          "title": "Розминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "pool": "yoga_open",
+              "seconds": 60
+            },
+            {
+              "ex": "y_side_stretch",
+              "seconds": 30
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "title": "Стегна",
+          "format": "circuit",
+          "rounds": 2,
+          "transition": 10,
+          "rest": 20,
+          "items": [
+            {
+              "ex": "y_low_lunge",
+              "seconds": 40
+            },
+            {
+              "ex": "y_wide_side_lunge",
+              "seconds": 30
+            },
+            {
+              "ex": "y_piriformis",
+              "seconds": 40
+            },
+            {
+              "ex": "y_bound_angle",
+              "seconds": 45
+            }
+          ]
+        },
+        {
+          "kind": "cooldown",
+          "title": "Заминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "ex": "y_supine_twist",
+              "seconds": 30
+            },
+            {
+              "ex": "y_childs",
+              "seconds": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dow": 3,
+      "slot": "AM",
+      "key": "M2",
+      "type": "flex",
+      "sport": "yoga",
+      "optional": true,
+      "title": "Ранок · рухливість і баланс",
+      "fold": "Пропустив? Додай до вечірньої розминки 30 с низького випаду на кожну ногу.",
+      "blocks": [
+        {
+          "kind": "main",
+          "title": "Ранкова послідовність",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "pool": "yoga_open",
+              "seconds": 45
+            },
+            {
+              "ex": "y_side_stretch",
+              "seconds": 30
+            },
+            {
+              "ex": "y_low_lunge",
+              "seconds": 30
+            },
+            {
+              "ex": "y_wide_side_lunge",
+              "seconds": 20
+            },
+            {
+              "ex": "y_tree",
+              "seconds": 20
+            },
+            {
+              "ex": "y_childs",
+              "seconds": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dow": 3,
+      "slot": "MID",
+      "key": "TB2",
+      "type": "strength",
+      "sport": "strength",
+      "place": "bars",
+      "title": "Обід · бруси й вис",
+      "blocks": [
+        {
+          "kind": "warmup",
+          "title": "Розминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "ex": "high_knees",
+              "seconds": 60
+            },
+            {
+              "ex": "shoulder_circles",
+              "seconds": 30
+            },
+            {
+              "ex": "arm_circles",
+              "seconds": 30
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "title": "Бруси + вис",
+          "format": "circuit",
+          "rounds": [
+            3,
+            4,
+            4,
+            2
+          ],
+          "transition": 30,
+          "rest": 90,
+          "items": [
+            {
+              "ex": "dip_neg",
+              "reps": 3
+            },
+            {
+              "ex": "hanging_knee_raise",
+              "reps": 8
+            }
+          ],
+          "active": true
+        },
+        {
+          "kind": "cooldown",
+          "title": "Заминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "ex": "s_chest",
+              "seconds": 30,
+              "note": "Біля стійки турніка: долоня на стійці, корпус від неї."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dow": 3,
+      "slot": "PM",
+      "key": "B",
+      "type": "strength",
+      "sport": "strength",
+      "title": "Сила B · одна нога, вузький жим, тяга",
+      "blocks": [
+        {
+          "kind": "warmup",
+          "title": "Розминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "pool": "pulse",
+              "seconds": 60
+            },
+            {
+              "pool": "spine",
+              "seconds": 40
+            },
+            {
+              "pool": "shoulders",
+              "seconds": 30
+            },
+            {
+              "ex": "ankle_circles",
+              "seconds": 20
+            },
+            {
+              "pool": "hips",
+              "seconds": 30
+            },
+            {
+              "ex": "squat_bw",
+              "reps": 10
+            },
+            {
+              "ex": "pushup_incline",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "title": "Акробатика на матах · падіння й перекат",
+          "format": "circuit",
+          "rounds": 2,
+          "transition": 15,
+          "rest": 40,
+          "items": [
+            {
+              "ex": "back_rock",
+              "reps": 6
+            },
+            {
+              "ex": "fall_forward",
+              "reps": 5
+            },
+            {
+              "ex": "shoulder_roll",
+              "reps": 2
+            }
+          ],
+          "active": true
+        },
+        {
+          "kind": "main",
+          "title": "Вузькі віджимання + Паллоф",
+          "format": "circuit",
+          "rounds": [
+            3,
+            3,
+            3,
+            2
+          ],
+          "transition": 30,
+          "rest": 60,
+          "items": [
+            {
+              "ex": "pushup_close",
+              "reps": 8
+            },
+            {
+              "ex": "pallof",
+              "reps": 10,
+              "kg": 10
+            }
+          ],
+          "active": true
+        },
+        {
+          "kind": "main",
+          "title": "Коло 1 · випад / тяга / плечі",
+          "format": "circuit",
+          "rounds": [
+            2,
+            3,
+            3,
+            2
+          ],
+          "transition": 10,
+          "rest": 60,
+          "items": [
+            {
+              "ex": "rev_lunge_offset",
+              "reps": 8,
+              "kg": 12.5
+            },
+            {
+              "ex": "cable_row",
+              "reps": 10,
+              "kg": 30
+            },
+            {
+              "ex": "pike_pushup",
+              "reps": 5
+            }
+          ],
+          "active": true
+        },
+        {
+          "kind": "main",
+          "title": "Коло 2 · спина, задня поверхня стегна, прес, руки",
+          "format": "circuit",
+          "rounds": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "transition": 10,
+          "rest": 40,
+          "items": [
+            {
+              "ex": "back_ext",
+              "reps": 10
+            },
+            {
+              "ex": "nordic_curl",
+              "reps": 4
+            },
+            {
+              "ex": "cable_crunch",
+              "reps": 12,
+              "kg": 20
+            },
+            {
+              "ex": "preacher_curl",
+              "reps": 10,
+              "kg": 12.5,
+              "note": "Вага — EZ-гриф разом із дисками. Якщо гриф важчий, запиши фактичну."
+            }
+          ],
+          "active": true
+        },
+        {
+          "kind": "cooldown",
+          "title": "Заминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "ex": "s_hamstring_stand",
+              "seconds": 30
+            },
+            {
+              "ex": "s_chest",
+              "seconds": 30
+            },
+            {
+              "ex": "s_quad",
+              "seconds": 30
+            },
+            {
+              "ex": "s_lat",
+              "seconds": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dow": 4,
+      "slot": "AM",
+      "key": "RW",
+      "type": "cardio",
+      "sport": "rowing",
+      "activity": "rower",
+      "title": "Веслування · аеробна база",
+      "requires": [
+        "rower"
+      ],
+      "phases": [
+        {
+          "phase": "warmup",
+          "minutes": 1,
+          "ex": "row_arms",
+          "text": "Школа гребка 1/4: лише руки, ноги прямі."
+        },
+        {
+          "phase": "warmup",
+          "minutes": 1,
+          "ex": "row_body",
+          "text": "Школа гребка 2/4: руки + корпус, ноги прямі."
+        },
+        {
+          "phase": "warmup",
+          "minutes": 1,
+          "ex": "row_half",
+          "text": "Школа гребка 3/4: пів-гребка — коліна наполовину."
+        },
+        {
+          "phase": "warmup",
+          "minutes": 2,
+          "ex": "row_erg",
+          "text": "Школа гребка 4/4: повний гребок, легко."
+        },
+        {
+          "phase": "steady",
+          "minutes": [
+            22,
+            27,
+            32,
+            17
+          ],
+          "progress": true,
+          "ex": "row_erg",
+          "text": "Розмовний темп: 20–24 гребки за хвилину, ритм 1 : 2 (швидко тягнеш, повільно повертаєшся). Заслінка — середня, не максимум."
+        },
+        {
+          "phase": "cooldown",
+          "minutes": 3,
+          "ex": "row_erg",
+          "text": "Дуже легко, 18–20 гребків за хвилину."
+        }
+      ],
+      "alt": {
+        "key": "E2",
+        "sport": "cardio",
+        "activity": "treadmill_walk",
+        "title": "Доріжка · швидка ходьба під нахилом",
+        "phases": [
+          {
+            "phase": "warmup",
+            "minutes": 4,
+            "text": "Ходьба: швидкість — кнопка 3 і перемикачем до 4,5–5 км/год, нахил 1–2 %."
+          },
+          {
+            "phase": "steady",
+            "minutes": [
+              22,
+              27,
+              32,
+              17
+            ],
+            "progress": true,
+            "text": "Нахил — кнопка 6, швидкість — кнопка 6 (6 км/год), поручні не тримай. Розмовний темп; пульс вище — зменш нахил."
+          },
+          {
+            "phase": "cooldown",
+            "minutes": 4,
+            "text": "Повільна ходьба: кнопка 3, нахил до 1 %."
+          }
+        ]
+      }
+    },
+    {
+      "dow": 4,
+      "slot": "MID",
+      "key": "L2",
+      "type": "strength",
+      "sport": "strength",
+      "optional": true,
+      "title": "Обід · корпус на килимку",
+      "blocks": [
+        {
+          "kind": "main",
+          "title": "Корпус і таз",
+          "format": "sequence",
+          "rounds": 2,
+          "items": [
+            {
+              "pool": "mat_spine",
+              "seconds": 30
+            },
+            {
+              "ex": "deadbug",
+              "reps": 6
+            },
+            {
+              "ex": "bird_dog",
+              "reps": 6
+            },
+            {
+              "ex": "sl_hip_raise",
+              "reps": 8
+            },
+            {
+              "ex": "side_plank",
+              "seconds": 20
+            },
+            {
+              "ex": "s_childs",
+              "seconds": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dow": 4,
+      "slot": "PM",
+      "key": "F",
+      "type": "flex",
+      "sport": "yoga",
+      "title": "Гнучкість і баланс",
+      "blocks": [
+        {
+          "kind": "warmup",
+          "title": "Розминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "pool": "yoga_open",
+              "seconds": 60
+            },
+            {
+              "ex": "y_side_stretch",
+              "seconds": 30
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "title": "Стегна й хребет",
+          "format": "circuit",
+          "rounds": 2,
+          "transition": 10,
+          "rest": 30,
+          "items": [
+            {
+              "ex": "y_low_lunge",
+              "seconds": 40
+            },
+            {
+              "ex": "y_wide_side_lunge",
+              "seconds": 30
+            },
+            {
+              "ex": "y_hamstring",
+              "seconds": 40
+            },
+            {
+              "ex": "y_piriformis",
+              "seconds": 40
+            },
+            {
+              "ex": "y_bound_angle",
+              "seconds": 45
+            },
+            {
+              "ex": "y_supine_twist",
+              "seconds": 30
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "title": "Баланс",
+          "format": "circuit",
+          "rounds": 2,
+          "transition": 10,
+          "rest": 20,
+          "items": [
+            {
+              "ex": "y_tree",
+              "seconds": 30
+            },
+            {
+              "ex": "y_warrior3",
+              "seconds": 20
+            }
+          ]
+        },
+        {
+          "kind": "cooldown",
+          "title": "Заминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "ex": "y_childs",
+              "seconds": 60
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dow": 5,
+      "slot": "AM",
+      "key": "MM3",
+      "type": "flex",
+      "sport": "yoga",
+      "optional": true,
+      "title": "Ранок · рухливість нижньої частини тіла",
+      "fold": "Пропустив? Додай до вечірньої розминки 45 с низького випаду на кожну ногу.",
+      "blocks": [
+        {
+          "kind": "main",
+          "title": "Стегна й хребет",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "pool": "yoga_open",
+              "seconds": 45
+            },
+            {
+              "ex": "y_low_lunge",
+              "seconds": 45
+            },
+            {
+              "ex": "y_wide_side_lunge",
+              "seconds": 45
+            },
+            {
+              "ex": "y_piriformis",
+              "seconds": 45
+            },
+            {
+              "ex": "y_supine_twist",
+              "seconds": 45
+            },
+            {
+              "ex": "y_childs",
+              "seconds": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dow": 5,
+      "slot": "MID",
+      "key": "TB3",
+      "type": "strength",
+      "sport": "strength",
+      "place": "bars",
+      "title": "Обід · турнік і бруси",
+      "blocks": [
+        {
+          "kind": "warmup",
+          "title": "Розминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "ex": "high_knees",
+              "seconds": 60
+            },
+            {
+              "ex": "shoulder_circles",
+              "seconds": 30
+            },
+            {
+              "ex": "arm_circles",
+              "seconds": 30
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "title": "Підтягування + бруси",
+          "format": "circuit",
+          "rounds": [
+            3,
+            4,
+            4,
+            2
+          ],
+          "transition": 30,
+          "rest": 90,
+          "items": [
+            {
+              "ex": "pullup_neg",
+              "reps": 3
+            },
+            {
+              "ex": "dip_neg",
+              "reps": 3
+            }
+          ],
+          "active": true
+        },
+        {
+          "kind": "cooldown",
+          "title": "Заминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "ex": "s_chest",
+              "seconds": 30,
+              "note": "Біля стійки турніка: долоня на стійці, корпус від неї."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dow": 5,
+      "slot": "PM",
+      "key": "C",
+      "type": "strength",
+      "sport": "strength",
+      "title": "Сила C · спритність, потужність, мах гирею",
+      "blocks": [
+        {
+          "kind": "warmup",
+          "title": "Розминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "pool": "pulse",
+              "seconds": 60
+            },
+            {
+              "ex": "ankle_circles",
+              "seconds": 20
+            },
+            {
+              "pool": "hips",
+              "seconds": 30
+            },
+            {
+              "pool": "spine",
+              "seconds": 40
+            },
+            {
+              "ex": "squat_bw",
+              "reps": 10
+            },
+            {
+              "ex": "pushup_incline",
+              "reps": 8
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "title": "Човниковий біг · розгін, гальмування, розворот",
+          "format": "circuit",
+          "rounds": [
+            3,
+            4,
+            5,
+            3
+          ],
+          "transition": 0,
+          "rest": 45,
+          "items": [
+            {
+              "ex": "shuttle",
+              "reps": 4,
+              "note": "Ходьбою назад до старту — це і є відпочинок."
+            }
+          ],
+          "active": true
+        },
+        {
+          "kind": "main",
+          "title": "Мах гирею + стрибок на куб",
+          "format": "circuit",
+          "rounds": [
+            3,
+            3,
+            3,
+            2
+          ],
+          "transition": 20,
+          "rest": 60,
+          "items": [
+            {
+              "ex": "kb_swing",
+              "reps": 12,
+              "kg": 16,
+              "note": "Рух від таза, не присід: стегна «вистрілюють», руки лише ведуть гирю до рівня грудей."
+            },
+            {
+              "ex": "box_jump",
+              "reps": 3,
+              "note": "Униз з куба — кроком. Найнижча сторона куба."
+            }
+          ],
+          "active": true
+        },
+        {
+          "kind": "main",
+          "title": "Атлетичне коло",
+          "format": "circuit",
+          "rounds": [
+            3,
+            4,
+            4,
+            3
+          ],
+          "transition": 10,
+          "rest": 45,
+          "items": [
+            {
+              "ex": "lateral_hop",
+              "reps": 5
+            },
+            {
+              "ex": "side_lunge",
+              "reps": 8
+            },
+            {
+              "ex": "bear_crawl",
+              "seconds": 30,
+              "min": true
+            },
+            {
+              "ex": "pushup",
+              "reps": 8
+            }
+          ],
+          "active": true
+        },
+        {
+          "kind": "main",
+          "title": "Одна нога й прес",
+          "format": "circuit",
+          "rounds": [
+            2,
+            2,
+            2,
+            1
+          ],
+          "transition": 10,
+          "rest": 40,
+          "items": [
+            {
+              "ex": "sl_rdl",
+              "reps": 8,
+              "kg": 12.5
+            },
+            {
+              "ex": "calf_sl",
+              "reps": 12
+            },
+            {
+              "ex": "cable_crunch",
+              "reps": 12,
+              "kg": 20
+            }
+          ],
+          "active": true
+        },
+        {
+          "kind": "cooldown",
+          "title": "Заминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "ex": "s_calf",
+              "seconds": 30
+            },
+            {
+              "ex": "s_hip_flexor",
+              "seconds": 30
+            },
+            {
+              "ex": "s_quad",
+              "seconds": 30
+            },
+            {
+              "ex": "s_hamstring_stand",
+              "seconds": 30
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dow": 6,
+      "slot": "PM",
+      "key": "I",
+      "type": "cardio",
+      "sport": "cardio",
+      "activity": "bag",
+      "title": "Бокс на мішку · раунди",
+      "phases": [
+        {
+          "phase": "warmup",
+          "minutes": 6,
+          "ex": "shadow_box",
+          "text": "2 хв скакалка або ходьба на місці легко, потім 4 хв бій з тінню: стійка, джеб-крос, рух ногами."
+        },
+        {
+          "phase": "intervals",
+          "repeat": [
+            4,
+            5,
+            6,
+            3
+          ],
+          "on": 2,
+          "off": 1,
+          "on_ex": "bag_work",
+          "text": "Раунд на мішку: комбінації 1-2, 1-1-2, 1-2 + ухил і крок навколо мішка; останні 20 с — швидка серія.",
+          "on_text": "Раунд: комбінації й рух навколо мішка, останні 20 с — швидка серія",
+          "off_text": "Відпочинок: ходи, видих довший за вдих",
+          "intensity": "hard"
+        },
+        {
+          "phase": "cooldown",
+          "minutes": 5,
+          "ex": "shadow_box",
+          "text": "Бій з тінню дуже легко, потім розтягни плечі й передпліччя."
+        }
+      ],
+      "requires": [
+        "punching_bag",
+        "boxing_gloves"
+      ],
+      "alt": [
+        {
+          "sport": "cardio",
+          "activity": "shadow",
+          "title": "Бій з тінню · раунди",
+          "phases": [
+            {
+              "phase": "warmup",
+              "minutes": 6,
+              "ex": "shadow_box",
+              "text": "2 хв ходьба або скакалка легко, потім 4 хв бій з тінню повільно: стійка, джеб-крос, рух ногами."
+            },
+            {
+              "phase": "intervals",
+              "repeat": [
+                4,
+                5,
+                6,
+                3
+              ],
+              "on": 2,
+              "off": 1,
+              "on_ex": "shadow_box",
+              "text": "Раунд: комбінації 1-2, 1-1-2, ухили й рух ногами; останні 20 с — швидкі удари на місці без зупинки (руки не випрямляй до клацання в лікті).",
+              "on_text": "Раунд: комбінації, ухили, рух; останні 20 с — швидкі удари на місці",
+              "off_text": "Відпочинок: ходи, видих довший за вдих",
+              "intensity": "hard"
+            },
+            {
+              "phase": "cooldown",
+              "minutes": 5,
+              "ex": "shadow_box",
+              "text": "Бій з тінню дуже легко, потім розтягни плечі й передпліччя."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "dow": 6,
+      "slot": "PM",
+      "key": "P",
+      "type": "native",
+      "sport": "pilates",
+      "native": "BBtOgBe",
+      "optional": true,
+      "title": "Пілатес · Master Core Control"
+    },
+    {
+      "dow": 7,
+      "slot": "AM",
+      "key": "E3",
+      "type": "cardio",
+      "sport": "rowing",
+      "activity": "rower",
+      "title": "Веслування · неділя",
+      "requires": [
+        "rower"
+      ],
+      "phases": [
+        {
+          "phase": "warmup",
+          "minutes": 5,
+          "ex": "row_erg",
+          "text": "Легко, 18–20 гребків за хвилину."
+        },
+        {
+          "phase": "steady",
+          "minutes": [
+            15,
+            20,
+            25,
+            12
+          ],
+          "progress": true,
+          "ex": "row_erg",
+          "text": "Розмовний темп: 20–22 гребки за хвилину. Далі — доріжка, окреме тренування на годиннику."
+        },
+        {
+          "phase": "cooldown",
+          "minutes": 2,
+          "ex": "row_erg",
+          "text": "Дуже легко. Збережи заняття й запусти наступне — «Доріжка · ходьба під нахилом»."
+        }
+      ],
+      "alt": {
+        "key": "E3O",
+        "sport": "walking",
+        "activity": "outdoor",
+        "title": "Швидка ходьба надворі",
+        "requires": [],
+        "phases": [
+          {
+            "phase": "steady",
+            "minutes": [
+              20,
+              25,
+              30,
+              15
+            ],
+            "progress": true,
+            "text": "Швидка ходьба в розмовному темпі: дихання прискорене, але можеш говорити. Пагорби — плюс."
+          }
+        ],
+        "description": "Надворі: профіль «Ходьба» на Fenix 7 → меню → «Тренування». Рівний швидкий крок."
+      }
+    },
+    {
+      "dow": 7,
+      "slot": "AM",
+      "type": "cardio",
+      "key": "E3W",
+      "sport": "cardio",
+      "activity": "treadmill_walk",
+      "title": "Доріжка · ходьба під нахилом",
+      "requires": [
+        "treadmill"
+      ],
+      "phases": [
+        {
+          "phase": "steady",
+          "minutes": [
+            15,
+            20,
+            25,
+            13
+          ],
+          "progress": true,
+          "ex": "tm_walk",
+          "text": [
+            "Нахил — кнопка 6, швидкість — кнопка 6 (6 км/год). Поручні не тримай. Пульс вище розмовного — зменш нахил перемикачем, а не швидкість.",
+            "Нахил 8 %: кнопка 6 і перемикачем нахилу вгору до 8. Швидкість — кнопка 6. Пульс вище розмовного — зменш нахил.",
+            "Нахил 10 %: кнопка 9 і перемикачем на 1 % нижче. Швидкість — кнопка 6. Пульс вище розмовного — зменш нахил.",
+            "Легший тиждень: нахил — кнопка 6, швидкість — кнопка 6."
+          ]
+        },
+        {
+          "phase": "cooldown",
+          "minutes": 4,
+          "ex": "tm_walk",
+          "text": "Нахил — кнопка 3 і перемикачем до 1 %, швидкість 4–5 км/год. Потім розтяжка."
+        }
+      ],
+      "alt": {
+        "key": "E3WO",
+        "sport": "walking",
+        "activity": "outdoor",
+        "title": "Швидка ходьба надворі",
+        "requires": [],
+        "phases": [
+          {
+            "phase": "steady",
+            "minutes": [
+              15,
+              20,
+              25,
+              13
+            ],
+            "progress": true,
+            "text": "Швидка ходьба в розмовному темпі: дихання прискорене, але можеш говорити. Пагорби — плюс."
+          }
+        ],
+        "description": "Надворі: профіль «Ходьба» на Fenix 7 → меню → «Тренування». Рівний швидкий крок."
+      }
+    },
+    {
+      "dow": 7,
+      "slot": "PM",
+      "key": "Y",
+      "type": "flex",
+      "sport": "yoga",
+      "title": "Довга розтяжка",
+      "blocks": [
+        {
+          "kind": "warmup",
+          "title": "Розминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "pool": "yoga_open",
+              "seconds": 60
+            },
+            {
+              "ex": "y_side_stretch",
+              "seconds": 30
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "title": "Довгі утримання",
+          "format": "circuit",
+          "rounds": 2,
+          "transition": 10,
+          "rest": 20,
+          "items": [
+            {
+              "ex": "y_low_lunge",
+              "seconds": 60
+            },
+            {
+              "ex": "y_hamstring",
+              "seconds": 60
+            },
+            {
+              "ex": "y_piriformis",
+              "seconds": 60
+            },
+            {
+              "ex": "y_wide_side_lunge",
+              "seconds": 40
+            },
+            {
+              "ex": "y_bound_angle",
+              "seconds": 60
+            },
+            {
+              "ex": "y_supine_twist",
+              "seconds": 45
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "title": "Баланс",
+          "format": "circuit",
+          "rounds": 2,
+          "transition": 10,
+          "rest": 20,
+          "items": [
+            {
+              "ex": "y_tree",
+              "seconds": 40
+            },
+            {
+              "ex": "y_warrior3",
+              "seconds": 25
+            }
+          ]
+        },
+        {
+          "kind": "cooldown",
+          "title": "Заминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "ex": "y_childs",
+              "seconds": 90
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "pools": {
+    "pulse": [
+      "high_knees",
+      "jumping_jacks",
+      "knee_hugs",
+      "high_kicks",
+      "jump_rope"
+    ],
+    "spine": [
+      "inchworm",
+      {
+        "ex": "lunge_twist",
+        "seconds": 20
+      },
+      "reach_sky"
+    ],
+    "hips": [
+      {
+        "ex": "leg_swings",
+        "seconds": 20
+      },
+      {
+        "ex": "leg_swings_side",
+        "seconds": 20
+      },
+      {
+        "ex": "stretch_side_lunge",
+        "seconds": 20
+      }
+    ],
+    "shoulders": [
+      "shoulder_circles",
+      "arm_circles",
+      {
+        "ex": "wall_slide",
+        "reps": 10
+      }
+    ],
+    "mat_spine": [
+      "cat_cow_w",
+      "cobra_w",
+      {
+        "ex": "thoracic_rot",
+        "reps": 6
+      }
+    ],
+    "yoga_open": [
+      "y_cat_cow",
+      "y_thread_needle",
+      "y_sphinx",
+      "y_downdog",
+      "y_puppy"
+    ]
+  },
+  "away": {
+    "home_strength": {
+      "type": "strength",
+      "sport": "strength",
+      "title": "Сила вдома · ноги, баланс, корпус",
+      "blocks": [
+        {
+          "kind": "warmup",
+          "title": "Розминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "pool": "pulse",
+              "seconds": 60
+            },
+            {
+              "ex": "ankle_circles",
+              "seconds": 20
+            },
+            {
+              "pool": "hips",
+              "seconds": 30
+            },
+            {
+              "pool": "spine",
+              "seconds": 40
+            },
+            {
+              "ex": "squat_bw",
+              "reps": 10
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "title": "Ноги й бічні рухи",
+          "format": "circuit",
+          "rounds": 2,
+          "transition": 10,
+          "rest": 45,
+          "active": true,
+          "items": [
+            {
+              "ex": "lateral_hop",
+              "reps": 6
+            },
+            {
+              "ex": "side_lunge",
+              "reps": 8
+            },
+            {
+              "ex": "calf_sl",
+              "reps": 12
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "title": "Верх тіла й таз",
+          "format": "circuit",
+          "rounds": 2,
+          "transition": 10,
+          "rest": 45,
+          "active": true,
+          "items": [
+            {
+              "ex": "pushup",
+              "reps": 10
+            },
+            {
+              "ex": "sl_hip_raise",
+              "reps": 8
+            },
+            {
+              "ex": "plank_arm_raise",
+              "reps": 6
+            },
+            {
+              "ex": "bear_crawl",
+              "seconds": 20
+            }
+          ]
+        },
+        {
+          "kind": "main",
+          "title": "Корпус",
+          "format": "circuit",
+          "rounds": 2,
+          "transition": 10,
+          "rest": 30,
+          "active": true,
+          "items": [
+            {
+              "ex": "squat_bw",
+              "reps": 15,
+              "note": "Повільно: 3 с униз, пауза внизу."
+            },
+            {
+              "ex": "side_plank",
+              "seconds": 20
+            },
+            {
+              "ex": "deadbug",
+              "reps": 6
+            }
+          ]
+        },
+        {
+          "kind": "cooldown",
+          "title": "Заминка",
+          "format": "sequence",
+          "rounds": 1,
+          "items": [
+            {
+              "ex": "s_quad",
+              "seconds": 30
+            },
+            {
+              "ex": "s_hip_flexor",
+              "seconds": 30
+            },
+            {
+              "ex": "s_hamstring_stand",
+              "seconds": 30,
+              "note": "П’ята на стільці або дивані."
+            },
+            {
+              "ex": "s_calf",
+              "seconds": 30
+            }
+          ]
+        }
+      ]
+    },
+    "resort": [
+      {
+        "key": "SW",
+        "slot": "AM",
+        "daily": true,
+        "type": "strength",
+        "sport": "strength",
+        "title": "Розминка перед схилом",
+        "blocks": [
+          {
+            "kind": "main",
+            "title": "Суглоби й пульс",
+            "format": "sequence",
+            "rounds": 1,
+            "items": [
+              {
+                "pool": "pulse",
+                "seconds": 45
+              },
+              {
+                "ex": "ankle_circles",
+                "seconds": 30
+              },
+              {
+                "pool": "hips",
+                "seconds": 30
+              },
+              {
+                "pool": "spine",
+                "seconds": 30
+              },
+              {
+                "ex": "squat_bw",
+                "reps": 10
+              },
+              {
+                "ex": "side_lunge",
+                "reps": 6
+              },
+              {
+                "ex": "arm_circles",
+                "seconds": 20
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "SS",
+        "slot": "PM",
+        "daily": true,
+        "type": "flex",
+        "sport": "yoga",
+        "title": "Розтяжка після катання",
+        "blocks": [
+          {
+            "kind": "main",
+            "title": "Стегна, спина, литки",
+            "format": "sequence",
+            "rounds": 1,
+            "items": [
+              {
+                "pool": "yoga_open",
+                "seconds": 45
+              },
+              {
+                "ex": "y_low_lunge",
+                "seconds": 45
+              },
+              {
+                "ex": "y_hamstring",
+                "seconds": 45
+              },
+              {
+                "ex": "y_piriformis",
+                "seconds": 45
+              },
+              {
+                "ex": "y_wide_side_lunge",
+                "seconds": 30
+              },
+              {
+                "ex": "y_supine_twist",
+                "seconds": 30
+              },
+              {
+                "ex": "y_childs",
+                "seconds": 60
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "key": "SR",
+        "slot": "PM",
+        "dows": [
+          2,
+          5
+        ],
+        "type": "strength",
+        "sport": "strength",
+        "title": "Сила в номері · верх тіла й корпус",
+        "blocks": [
+          {
+            "kind": "warmup",
+            "title": "Розминка",
+            "format": "sequence",
+            "rounds": 1,
+            "items": [
+              {
+                "ex": "arm_circles",
+                "seconds": 30
+              },
+              {
+                "pool": "shoulders",
+                "seconds": 30
+              },
+              {
+                "pool": "spine",
+                "seconds": 40
+              }
+            ]
+          },
+          {
+            "kind": "main",
+            "title": "Верх тіла й корпус",
+            "format": "circuit",
+            "rounds": 3,
+            "transition": 10,
+            "rest": 45,
+            "active": true,
+            "items": [
+              {
+                "ex": "pushup",
+                "reps": 10
+              },
+              {
+                "ex": "pike_pushup",
+                "reps": 6
+              },
+              {
+                "ex": "y_raise",
+                "reps": 10
+              },
+              {
+                "ex": "plank_arm_raise",
+                "reps": 6
+              },
+              {
+                "ex": "side_plank",
+                "seconds": 20
+              },
+              {
+                "ex": "deadbug",
+                "reps": 6
+              }
+            ]
+          },
+          {
+            "kind": "cooldown",
+            "title": "Заминка",
+            "format": "sequence",
+            "rounds": 1,
+            "items": [
+              {
+                "ex": "s_chest",
+                "seconds": 30
+              },
+              {
+                "ex": "s_childs",
+                "seconds": 45
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "tests": {
+    "every_weeks": 6,
+    "from": "2026-12-21",
+    "title": "Контрольний тест",
+    "note": "Раз на 6 тижнів: заміри замість звичайного заняття. Не поспішай, роби на свіжу голову; результат введи в журнал — з нього підлаштуються дозування й буде графік прогресу.",
+    "warmup": [
+      {
+        "ex": "jumping_jacks",
+        "seconds": 60
+      },
+      {
+        "ex": "arm_circles",
+        "seconds": 30
+      },
+      {
+        "ex": "leg_swings",
+        "seconds": 30
+      },
+      {
+        "ex": "squat_bw",
+        "reps": 10
+      },
+      {
+        "ex": "pushup_incline",
+        "reps": 8
+      }
+    ],
+    "items": [
+      {
+        "ex": "long_jump",
+        "metric": "cm",
+        "better": "more",
+        "label": "Стрибок у довжину",
+        "note": "3 спроби, рахується найкраща; см від лінії до п’яти."
+      },
+      {
+        "ex": "pushup",
+        "metric": "reps",
+        "better": "more",
+        "label": "Віджимання до відмови",
+        "note": "До відмови з рівним тілом; зупинись, коли техніка ламається.",
+        "calibrate": 0.6
+      },
+      {
+        "ex": "pullup",
+        "metric": "reps",
+        "better": "more",
+        "label": "Підтягування до відмови",
+        "note": "Якщо турніка немає — пропусти.",
+        "calibrate": 0.6
+      },
+      {
+        "ex": "bear_crawl",
+        "metric": "seconds",
+        "better": "more",
+        "label": "Ведмежа планка",
+        "note": "Утримуй на місці, коліна 3 см над підлогою, до втрати позиції.",
+        "calibrate": 0.5
+      },
+      {
+        "ex": "sit_reach",
+        "metric": "cm",
+        "better": "more",
+        "label": "Нахил уперед сидячи",
+        "note": "Дві спроби; см за носками — плюс, не дотягуєшся — мінус.",
+        "signed": true
+      },
+      {
+        "ex": "row_erg",
+        "metric": "time",
+        "better": "less",
+        "label": "500 м на гребному тренажері",
+        "note": "Засічи час 500 м з табло; темп — максимальний, який утримаєш."
+      }
+    ]
+  }
+}
